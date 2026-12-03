@@ -19,3 +19,9 @@ Discord sign-in opens in your browser. Queue Launcher uses your Discord profile 
 If you close the Discord authorization page before finishing, click **Sign in with Discord** again in Queue Launcher. The same button starts a fresh sign-in attempt.
 
 Publishing automatically removes superseded stable launcher releases and their version tags after the new EXE download passes SHA-256 verification. The latest download link always points to the current release.
+
+## Version controls (1.15 and later)
+
+The owner edits [owner-access.json](owner-access.json). The existing `allow` switch remains the master switch. `minimum_version` requires an update, `latest_version` identifies the current release, and `blocked_versions` lists individual releases that must stop. Unsupported releases show **Update required** with a **Download update** button. Checks run at startup and daily while running; temporary GitHub outages retain only the original seven-day signed approval. First use of the new version-aware policy requires a successful online check.
+
+Both signed access files are retained: the original `access.json` serves older clients, and `v2/access.json` carries the signed version rules. `legacy_allow` stays false after the verified migration so older applications cannot resume operation. Do not manually edit generated access files; a scheduled workflow signs the owner's controls daily. Production releases do not contain the development CAPTCHA auto-click feature.

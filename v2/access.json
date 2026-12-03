@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "server_id": "1546565418896859206",
+  "allow": true,
+  "issued_at": "2026-12-03T19:44:07Z",
+  "expires_at": "2026-12-10T19:44:07Z",
+  "minimum_version": "1.15.0",
+  "latest_version": "1.15.0",
+  "blocked_versions": [],
+  "download_url": "https://github.com/rthom1814/QueueLauncher/releases/latest/download/Queue.Launcher.exe",
+  "signature": "OKmPPpEEPBKtLxZXVDOlxQhCBxQHFPk3kgn4WxLKR5vA55TSkhlFead7xuY/tZUkJGLAbF8m2QJx8kJf4FopVmckjLgPRfwUih4mU7vOPkg89HOQj+qBgkuBfH463J6BNXDdUvgS+dzH4HNqtTDBdcBOIzVe0G//06vzakcoiNdu4iE98k3xJf2b+4fJRnA16GX5eJuGQumtiD44F+MDglbpf87RIh5i9Vc78wyexYTZGFoAOk67q6hZefpJnwMg1NAPBlMkjHj9z9pHxJyl0AiJTOOE22yVOJwK6oAUBnEB0GKkRcK2xX5HvtVlD6aBe4mSoin3XtOSHgvLqe+yLn86Bx8XjRr/F3pT1lEJlzrdOQS0B8a9z/Y8mxOpiARSNJrKwh2Bhb9ejEaPXPR74sIlllcpoZ6s874O+11LrjVVBlktNuJn1euRcE0tnCeFigyxrecUuunNF16mXI5zKrkwEXIbLpE9eD9P+/uWRqW7UsOVa/zsNQ1vKzr9wIQ8"
+}

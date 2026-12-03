@@ -20,6 +20,8 @@ jobs:
     if: github.repository == 'rthom1814/QueueLauncher' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      tag: ${{ steps.verified.outputs.tag }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - name: Verify the locally built and obfuscated artifact
@@ -79,11 +81,47 @@ jobs:
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" \
             --pattern 'Queue.Launcher.exe' --dir "$RUNNER_TEMP/published-exe"
           printf '%s  %s\n' "$EXPECTED_DIGEST" "$RUNNER_TEMP/published-exe/Queue.Launcher.exe" | sha256sum --check
+  retire-legacy:
+    needs: publish
+    runs-on: windows-latest
+    timeout-minutes: 5
+    concurrency:
+      group: owner-access-renewal
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Preserve the legacy file and sign retirement after the new download is verified
+        shell: pwsh
+        env:
+          ACCESS_KEY_QUEUE_LAUNCHER: ${{ secrets.ACCESS_KEY_QUEUE_LAUNCHER }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $control = Get-Content owner-access.json -Raw | ConvertFrom-Json
+          $control | Add-Member -NotePropertyName legacy_allow -NotePropertyValue $false -Force
+          $control | ConvertTo-Json -Depth 4 | Set-Content owner-access.json -Encoding utf8
+          ./renew-access.ps1
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- owner-access.json access.json v2/access.json
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          if ($LASTEXITCODE -ne 1) { throw 'Could not compare owner policies.' }
+          git commit -m 'Retire legacy clients after verified version-controlled release'
+          if ($LASTEXITCODE -ne 0) { throw 'Could not commit owner policies.' }
+          git push origin HEAD:main
+          if ($LASTEXITCODE -ne 0) { throw 'Owner policy changed during signing; rerun against the current owner decision.' }
+  cleanup:
+    needs: [publish, retire-legacy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
       - name: Retire older stable launcher releases after download verification
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          TAG: ${{ steps.verified.outputs.tag }}
+          TAG: ${{ needs.publish.outputs.tag }}
         run: |
           set -euo pipefail
           gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/all-releases.json"
@@ -114,3 +152,24 @@ jobs:
           while IFS= read -r old_tag; do
             gh release delete "$old_tag" --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes
           done < "$RUNNER_TEMP/retire-tags.txt"
+          # Remove older stable version tags even when their release was already removed.
+          gh api --paginate "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v" > "$RUNNER_TEMP/all-version-refs.json"
+          python3 - <<'PY' > "$RUNNER_TEMP/orphan-tags.txt"
+          import json, os, pathlib, re
+          current = tuple(map(int, os.environ['TAG'][1:].split('.')))
+          data = (pathlib.Path(os.environ['RUNNER_TEMP']) / 'all-version-refs.json').read_text()
+          decoder = json.JSONDecoder()
+          refs = []
+          while data.strip():
+              page, offset = decoder.raw_decode(data.lstrip())
+              refs.extend(page)
+              data = data.lstrip()[offset:]
+          for item in refs:
+              tag = item['ref'].removeprefix('refs/tags/')
+              match = re.fullmatch(r'v([0-9]+)\.([0-9]+)\.([0-9]+)', tag)
+              if match and tuple(map(int, match.groups())) < current:
+                  print(tag)
+          PY
+          while IFS= read -r old_tag; do
+            gh api --method DELETE "repos/$GITHUB_REPOSITORY/git/refs/tags/$old_tag"
+          done < "$RUNNER_TEMP/orphan-tags.txt"
