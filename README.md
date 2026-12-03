@@ -12,7 +12,7 @@ The release is a single EXE. Install Brave separately if needed. Sign in with Di
 
 Owner approval is checked at startup and daily while running. During temporary GitHub outages, a previously verified Allow can be used until its original seven-day expiry. A signed Deny or expired approval stops launcher operations. Discord sign-in still requires access to Discord.
 
-This public repository holds the protected application distribution, release information, and signed-access publishing helpers. Application development sources, obfuscation mappings, and private signing keys are not included. Obfuscar name renaming and string hiding are verified locally before publishing; reverse engineering remains possible.
+This public repository holds the protected application distribution, release information, and signed-access publishing helpers. Application development sources, obfuscation mappings, and private signing keys are not included. Obfuscar name renaming and string hiding are verified locally before publishing.
 
 Discord sign-in opens in your browser. Queue Launcher uses your Discord profile to verify your identity and confirm NorCal TCG server membership. Your Discord password is never shared with the app.
 
