@@ -1,8 +1,8 @@
 param([string]$RepositoryPath = $PSScriptRoot)
 $ErrorActionPreference = 'Stop'
-if ([string]::IsNullOrWhiteSpace($env:QUEUE_ACCESS_KEY)) { throw 'Missing QUEUE_ACCESS_KEY secret. No unsigned fallback is allowed.' }
-$keyBytes = [Convert]::FromBase64String($env:QUEUE_ACCESS_KEY)
-$env:QUEUE_ACCESS_KEY = $null
+if ([string]::IsNullOrWhiteSpace($env:ACCESS_KEY_QUEUE_LAUNCHER)) { throw 'Missing ACCESS_KEY_QUEUE_LAUNCHER secret. No unsigned fallback is allowed.' }
+$keyBytes = [Convert]::FromBase64String($env:ACCESS_KEY_QUEUE_LAUNCHER)
+$env:ACCESS_KEY_QUEUE_LAUNCHER = $null
 $rsa = New-Object System.Security.Cryptography.RSACryptoServiceProvider(3072, (New-Object System.Security.Cryptography.CspParameters -Property @{ ProviderType = 24 }))
 $rsa.PersistKeyInCsp = $false
 try {

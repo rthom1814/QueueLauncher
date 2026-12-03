@@ -31,7 +31,7 @@ jobs:
       - name: Sign current owner decision for seven days
         shell: pwsh
         env:
-          QUEUE_ACCESS_KEY: ${{ secrets.QUEUE_ACCESS_KEY }}
+          ACCESS_KEY_QUEUE_LAUNCHER: ${{ secrets.ACCESS_KEY_QUEUE_LAUNCHER }}
         run: ./renew-access.ps1
       - name: Publish signed file
         shell: pwsh
