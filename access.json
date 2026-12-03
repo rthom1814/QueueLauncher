@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "server_id": "1546565418896859206",
-  "allow": true,
-  "issued_at": "2026-12-03T19:48:53Z",
-  "expires_at": "2026-12-10T19:48:53Z",
-  "signature": "InoIE2V/TutXCCQxGo1daLUyAO2OONSnmrkIXU/QwmFohYEJsj3NKYmQwZxFu+VyjPI2XLOkY9bK1i8/7VBEPG3/acpNam+HN4yysffYjk2bgtDs4TJPh9tUVawcrZ1S9bGJGeFB7wojDJ6Wj4KiBegKXyrIPln270xazxZ5X+MyzlPvpCue/JqrH8gFOrbt0Qm3ooQb5ukXTq1YTIxye2Qmk2+Klj2NaR+Kd5N3fKaow8jUAgY3H5+Z4DnglqnqBCcVaQRuR/zfyACOoOJEaIRSAYz1bkQ6vVNNzwMiAPxgb7Yn+VdTBUds0Yy4kxbAHCUc0ES5zGoFrtKK2frQ6IeM69FzZ9qph3ctsc+EMMXihgdlBYD54VVdN/HSgYVIp8yc/8Vhm+dAQ2XES69RJ+ZxSpcmKPXR0bZovr5wQGC1Tl3K1nKpo54dERpgSY+teoOK7D1JbFyzPBFc3mMeFkcnTPiJMLEumtFWCHLWmzRXsdldzBOA0PHqO7U472eM"
+  "allow": false,
+  "issued_at": "2026-12-03T19:49:08Z",
+  "expires_at": "2026-12-10T19:49:08Z",
+  "signature": "kS10J/uYyS2+jQWo9aMj0Iks9anLJtlqFGdp7h1VwW/3SBpqpGwSlGDbCsPtwwnRxJ/3ekvfkyVUhLq0g/5VNjY+u6IxbmJVY6sbYaGSee7+lMNOSsQfq8UWDw1a+jsSlI+FPQZ8LTeJ15nh3lpZcpHz5ysnOvaY9SON9rXStatRf56nPJ7wSiC+3IDQH2JB1EmesLvLHrfhFYHMrQDfrSblPgQb1++19TkhCJt8wKIxNS6AudhBuTk2BTRCRL0WiCyGzG5kHRz/uIsU6RDKDknNzCp+aS88G6YOychbIrDMQoCcMdG7NtvzEUDT0d9KG0FQ2LLh2mhUi97pik2lUpqsBTU6Gcg1pUyvfPa1I2MWvTWNun+7s3SV0uTuE8G2Anmy7ZtL0ypEQgEXtLUgKJ+VACd4RWtkEHQ5U/dIFv3f0QTlZQaP2fns/shH5y9ebbTuxkEgPibSOl3klVW2gVDzpBVUhiyVz7u1b0ngXP0ISy5MfiwAnLtgFRjTy0UY"
 }
