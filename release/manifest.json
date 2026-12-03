@@ -1,0 +1,9 @@
+{
+  "version": "1.14.0",
+  "configuration": "Production",
+  "file": "Private Window Launcher.exe",
+  "sha256": "6AD87290818C5BB8359E0AC63B7E60932C155D948312DAB592267FE874AA5DB0",
+  "obfuscation_verified": true,
+  "protection": "Obfuscar 2.2.50: metadata renaming and reversible string hiding, verified locally.",
+  "application_source_included": false
+}
