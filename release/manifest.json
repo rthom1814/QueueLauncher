@@ -1,8 +1,8 @@
 {
-  "version": "1.14.2",
+  "version": "1.14.3",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "F2F85A2759A3B6A8FDFF9E481149535899ACDB85C49D4273C17E93477D66A244",
+  "sha256": "D91D406F2CDC401D17B2DA0B0297189F3BA3593242C40A7B639D31C7F4A432A9",
   "obfuscation_verified": true,
   "protection": "Obfuscar 2.2.50: metadata renaming and reversible string hiding, verified locally.",
   "logo_embedded": true,

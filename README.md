@@ -16,4 +16,6 @@ This public repository holds the protected application distribution, release inf
 
 Discord sign-in opens in your browser. Queue Launcher uses your Discord profile to verify your identity and confirm NorCal TCG server membership. Your Discord password is never shared with the app.
 
+If you close the Discord authorization page before finishing, click **Sign in with Discord** again in Queue Launcher. The same button starts a fresh sign-in attempt.
+
 Publishing automatically removes superseded stable launcher releases and their version tags after the new EXE download passes SHA-256 verification. The latest download link always points to the current release.

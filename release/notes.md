@@ -1,22 +1,17 @@
-Queue Launcher 1.14.2 adds the approved NorCal TCG startup screen.
+Queue Launcher 1.14.3 fixes Discord sign-in becoming unavailable after the authorization browser page is closed.
 
-Queue Launcher supports monitoring **Costco queues** in Brave. It is an independent app, not affiliated with or endorsed by Costco.
+- The button always reads **Sign in with Discord**.
+- Click it again to cancel an unfinished sign-in and open a fresh Discord authorization page.
+- The old callback listener is released before restarting. Abandoned browser responses cannot complete the new sign-in.
+- Closing Queue Launcher cancels the pending sign-in and any requested restart.
 
-The startup screen displays the full NorCal TCG logo, Queue Launcher title, Sign in with Discord button, and a short explanation of what sign-in does. Developer setup fields, application/server IDs, redirect URI and developer portal links are removed.
+The NorCal TCG startup logo, privacy disclosure, Discord membership checks and signed owner-approval checks remain in place. Your Discord password is never shared with Queue Launcher. Existing settings and saved tab sessions carry over.
 
-Sign-in opens Discord in your browser. Queue Launcher uses your Discord profile to verify your identity and confirm NorCal TCG server membership. Your Discord password is never shared with the app.
+Download **Queue.Launcher.exe** below. The logo, assets and required notices are embedded in this single Windows EXE. Settings and the protected approval cache remain separate in your Windows profile. Discord sign-in requires an internet connection. Queue Launcher is an independent app for monitoring Costco queues in Brave, not affiliated with or endorsed by Costco.
 
-Production release with no development bypass.
+Built locally using free tools. Obfuscar metadata renaming and reversible string hiding were applied and verified. Reverse engineering remains possible. The retry flow is regression-tested before and after obfuscation using a real loopback callback and mocked Discord API responses. Application development sources and signing keys are not distributed.
 
-- Requires membership in the configured Discord server and signed owner approval.
-- Checks owner approval at startup and daily while running.
-- During temporary GitHub outages, an existing signed Allow remains usable until its original seven-day expiry. Signed Deny and expiry stop launcher operations.
-- Includes Close tabs for launcher-managed tabs and windows; other tabs remain open.
-- Existing settings, saved tab sessions, Discord setup and unexpired owner approvals carry over. A PayPal donation link is not included.
-
-Download **Queue.Launcher.exe** below. The logo, required assets and notices are embedded in this single Windows EXE; settings and the protected approval cache are stored separately in your Windows user profile. Discord sign-in requires a connection to Discord. Publishing verifies the new download's SHA-256 before automatically removing older stable launcher releases and their version tags.
-
-Built locally using free tools. Obfuscar metadata renaming and string hiding were applied and verified; reverse engineering remains possible. Required notices are embedded. Application development sources and signing keys are not distributed.
+After verifying the new download's SHA-256, publishing automatically removes older stable launcher releases and their version tags. Local checkpoints and Git commit history are preserved.
 
 SHA-256:
-`F2F85A2759A3B6A8FDFF9E481149535899ACDB85C49D4273C17E93477D66A244`
+`D91D406F2CDC401D17B2DA0B0297189F3BA3593242C40A7B639D31C7F4A432A9`
