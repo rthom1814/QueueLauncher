@@ -2,11 +2,11 @@
   "schema_version": 2,
   "server_id": "1546565418896859206",
   "allow": true,
-  "issued_at": "2026-12-03T20:32:26Z",
-  "expires_at": "2026-12-10T20:32:26Z",
+  "issued_at": "2026-12-03T20:51:56Z",
+  "expires_at": "2026-12-10T20:51:56Z",
   "minimum_version": "1.15.0",
-  "latest_version": "1.15.1",
+  "latest_version": "1.15.2",
   "blocked_versions": [],
   "download_url": "https://github.com/rthom1814/QueueLauncher/releases/latest/download/Queue.Launcher.exe",
-  "signature": "WGb0se368gDGCC51I8k8MRkk8/xE3TsIdpsFihmJPUPv7VEsRV/91ODRQu/AGnVOVtx9CEZMSVGNFUtWTZ7QsFrDghhaFz1hWNcsmSrVJP4rBUYMJpS1jznr3gXloTqvx5Ly5HHFOvZ4/nDU8Drl+ciJkz0wUSh8DNxxuk1Y5aoQlq6mzJWxQochSerFhwLA/+MxIbTSnjtbcTPLNW/StGH2GjikIAAhg5+gc+IS8cHY9GrV53Kk2o/HdNkJ3HB/KyyCLstC8ddoJEfUiqg0JY/L7exxgQcNFdMVlhYmVGeFn944kZBTocajPjfTzNY88uFDbU70rkMG0u0v2EgCzpvtLidejGWlRmUVX5nbbrC9OLR1Tj71RKb1b87G/JyK14uqxMYvh6XkSVvp7AT2VnHvHNSaYAofEbrETgzBDbbQGBMMUdloMhEX5Q2gD5rVKeZno24E9b3x7WY/UtR1opA4/9Xr68VA3kbASy8kt4RoPT2GSA6z7EqKMnxk96rv"
+  "signature": "NATCDf+apazBlcmx5GPGeAjJXnZPO9GUvZKG4zxm4bFF1+E6HI2aFQ3FGs3wPpd6pjwj/x/MZdIqX4HIoCOXbf4RKUlGQGqDN1gzqLD5T1R6HIPN15TWQmR8+aqMHZtFTRgbHZY0RIGnjRjIu5BjmxmspX1N91PAb3GJIOz7Ig2VKNhZXS+dLvdgmh5qkABSIkTvtBMV7D0bppMLL3bZ4LEFSk629ScnDQzuwH0Ehv9o3+DiNQcK73jBKKEcxyTr1b+adbqxKpdHJuKrnSDihkUfg4qGNVS1upDcfeYYJv6KAWAav7fmcvZ6rsCXEWUfDL6rYr6iExHztasY5TE+DgM9cF1YXy6/VAX/N+RDHxfJ2+hHwIiBYBMRT2o2gCeIV3pV5hhqYw3cXj85ILHDHD5XGwWw8xA9WToqmYVPXjDJtawhTXC+ZEAGB6uMx2PTkjo8GPBhrK24LgqTjrJe3dZ5H0ewkmZEcKnS+ZffDH3G9tkFGh+AYwsUZmnnEtss"
 }
