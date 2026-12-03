@@ -1,12 +1,14 @@
 {
-  "version": "1.15.0",
+  "version": "1.15.1",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "59DAE56A2066BBF4B8800D94AF6CFEEBBDA9F8087FAAD8329845BF578FA63AA6",
+  "sha256": "D6408DB2C3516FA6ACAFF6E7311EC80672F51BEAB9A7D87D55E3B82A9B597744",
   "obfuscation_verified": true,
   "protection": "Obfuscar 2.2.50: verified metadata renaming and reversible string hiding, free/local.",
   "logo_embedded": true,
   "application_source_included": false,
   "signed_version_controls": true,
-  "production_auto_click_excluded": true
+  "production_auto_click_excluded": true,
+  "norcal_icon_embedded": true,
+  "tray_verified": true
 }

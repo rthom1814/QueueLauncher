@@ -1,19 +1,14 @@
-Queue Launcher 1.15.0 adds owner-controlled version rules and a clearer launch panel.
+Queue Launcher 1.15.1 adds NorCal app branding and a system tray icon.
 
-- The existing signed owner kill switch, daily checks and seven-day outage grace remain in place.
-- Signed controls now include the minimum supported version, latest version and individually blocked versions.
-- Unsupported versions show **Update required** with the installed/minimum/latest versions and a **Download update** button. Launcher operations stop; browser tabs stay open.
-- A newly received version restriction is saved so restarting during a GitHub outage cannot restore an earlier Allow.
-- The CAPTCHA auto-click option and implementation are excluded from Production; they remain in private Development builds. CAPTCHA focus remains available.
-- Removed the **Tab Limit** text between Open tabs and the selector. Its accessible name and information tooltip remain.
-- Added a live **Available RAM** display to the Dashboard launch panel. RAM settings remain in Queue settings.
+- The NorCal artwork is now the EXE, Windows taskbar and title-bar icon.
+- The system tray offers **Open Queue Launcher** and **Exit**. Left-click restores the launcher.
+- Exit closes the launcher gracefully and leaves managed browser tabs open. Closing the launcher removes its tray icon.
+- Multiple icon sizes are embedded for small tray icons and larger Explorer views; no loose icon file is required.
 
-The NorCal TCG startup logo, Discord membership checks, sign-in retry and saved browser sessions remain supported. Your Discord password is never shared with Queue Launcher. Existing settings carry over. The version-aware approval cache is separate, so the first sign-in in this release requires a successful online owner check.
+Signed version rules, the owner kill switch, seven-day outage grace, Discord membership checks, available RAM display and production-only removal of CAPTCHA auto-click remain in place. The minimum supported version remains 1.15.0; this branding patch is advertised as the latest version.
 
-Download **Queue.Launcher.exe** below. The logo, assets and notices are embedded in one Windows EXE. Queue Launcher supports monitoring Costco queues in Brave and is not affiliated with or endorsed by Costco. No PayPal link is included.
+Download **Queue.Launcher.exe** below. This is a single Windows EXE for monitoring Costco queues in Brave. Queue Launcher is independent and not affiliated with or endorsed by Costco. Application development source, obfuscation mappings and signing keys are not distributed. Free local Obfuscar name renaming and string hiding are applied and verified.
 
-Application development sources, obfuscation mappings and private signing keys are not distributed. The EXE is built locally with free tools and verified Obfuscar metadata renaming and reversible string hiding. Reverse engineering remains possible.
+The new download must pass SHA-256 verification before older stable releases and tags are removed. Both signed access files, local backups and Git history are retained.
 
-After the new download passes checksum verification, publishing preserves both access files, signs the legacy access decision as Deny, and removes older stable releases and their version tags. It preserves local checkpoints and Git commit history. Existing pre-1.15 copies receive a compatible owner Deny on their next successful check; they cannot display this release's new update screen. During a temporary GitHub outage, previously cached approval can last only until its original signed expiry.
-
-SHA-256: `59DAE56A2066BBF4B8800D94AF6CFEEBBDA9F8087FAAD8329845BF578FA63AA6`
+SHA-256: `D6408DB2C3516FA6ACAFF6E7311EC80672F51BEAB9A7D87D55E3B82A9B597744`
