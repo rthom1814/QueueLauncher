@@ -64,7 +64,7 @@ jobs:
           else
             gh release create "$TAG" 'release/Queue Launcher.exe' \
               --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-              --title "Queue Launcher $VERSION — Costco queue support" \
+              --title "Queue Launcher $VERSION" \
               --notes-file release/notes.md
           fi
           gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest
@@ -79,29 +79,38 @@ jobs:
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" \
             --pattern 'Queue.Launcher.exe' --dir "$RUNNER_TEMP/published-exe"
           printf '%s  %s\n' "$EXPECTED_DIGEST" "$RUNNER_TEMP/published-exe/Queue.Launcher.exe" | sha256sum --check
-      - name: Retire only the superseded 1.14.0 EXE download
-        if: steps.verified.outputs.tag == 'v1.14.1'
+      - name: Retire older stable launcher releases after download verification
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.verified.outputs.tag }}
         run: |
           set -euo pipefail
-          gh release view v1.14.0 --repo "$GITHUB_REPOSITORY" --json assets > "$RUNNER_TEMP/previous-release.json"
-          python3 - <<'PY' > "$RUNNER_TEMP/retire-assets.txt"
-          import json, os, pathlib
-          previous = json.loads((pathlib.Path(os.environ['RUNNER_TEMP']) / 'previous-release.json').read_text())
-          for asset in previous['assets']:
-              if asset['name'] in ('Private.Window.Launcher.exe', 'Private Window Launcher.exe'):
-                  print(asset['name'])
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/all-releases.json"
+          python3 - <<'PY' > "$RUNNER_TEMP/retire-tags.txt"
+          import json, os, pathlib, re
+          def version(tag):
+              match = re.fullmatch(r'v([0-9]+)\.([0-9]+)\.([0-9]+)', tag)
+              return tuple(map(int, match.groups())) if match else None
+          current = version(os.environ['TAG'])
+          if current is None:
+              raise SystemExit('Current release tag is invalid; nothing will be retired.')
+          data = (pathlib.Path(os.environ['RUNNER_TEMP']) / 'all-releases.json').read_text()
+          decoder = json.JSONDecoder()
+          releases = []
+          while data.strip():
+              page, offset = decoder.raw_decode(data.lstrip())
+              releases.extend(page)
+              data = data.lstrip()[offset:]
+          for release in releases:
+              tag = release['tag_name']
+              prior = version(tag)
+              name = release.get('name') or ''
+              if (prior is not None and prior < current and not release['draft']
+                  and not release['prerelease']
+                  and re.match(r'^(?:Queue Launcher|Window Launcher|Private Window Launcher) ', name)):
+                  print(tag)
           PY
-          while IFS= read -r asset; do
-            gh release delete-asset v1.14.0 "$asset" --repo "$GITHUB_REPOSITORY" --yes
-          done < "$RUNNER_TEMP/retire-assets.txt"
-          cat > "$RUNNER_TEMP/superseded-notes.md" <<'NOTES'
-          Superseded by [Queue Launcher 1.14.1](https://github.com/rthom1814/QueueLauncher/releases/tag/v1.14.1).
-
-          The old-name EXE download has been retired. Download Queue Launcher from the latest release. This historical tag contains distribution and access-control files, not application development sources.
-          NOTES
-          gh release edit v1.14.0 --repo "$GITHUB_REPOSITORY" \
-            --title 'Window Launcher 1.14.0 — Superseded' --latest=false \
-            --notes-file "$RUNNER_TEMP/superseded-notes.md"
+          while IFS= read -r old_tag; do
+            gh release delete "$old_tag" --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes
+          done < "$RUNNER_TEMP/retire-tags.txt"
