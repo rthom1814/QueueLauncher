@@ -25,3 +25,9 @@ Publishing automatically removes superseded stable launcher releases and their v
 The owner edits [owner-access.json](owner-access.json). The existing `allow` switch remains the master switch. `minimum_version` requires an update, `latest_version` identifies the current release, and `blocked_versions` lists individual releases that must stop. Unsupported releases show **Update required** with a **Download update** button. Checks run at startup and daily while running; temporary GitHub outages retain only the original seven-day signed approval. First use of the new version-aware policy requires a successful online check.
 
 Both signed access files are retained: the original `access.json` serves older clients, and `v2/access.json` carries the signed version rules. `legacy_allow` stays false after the verified migration so older applications cannot resume operation. Do not manually edit generated access files; a scheduled workflow signs the owner's controls daily. Production releases do not contain the development CAPTCHA auto-click feature.
+
+## Daily Discord sign-in
+
+In version 1.15.2 and later, a successful Discord sign-in is remembered until local midnight (or earlier token expiry) on the same Windows account. Reopening that day skips the Discord authorization page. Owner approval/version rules and Discord identity/server membership are still checked silently, so a connection to Discord is required.
+
+The saved session is encrypted with Windows account protection. Your password, refresh token and client secret are not saved; tokens are not written to diagnostic logs. Use the tray's **Sign out** to clear the saved sign-in or switch accounts. Normal **Exit** preserves today's sign-in. Sign in once after installing this update to establish the daily session.

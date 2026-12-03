@@ -1,14 +1,14 @@
-Queue Launcher 1.15.1 adds NorCal app branding and a system tray icon.
+Queue Launcher 1.15.2 remembers your Discord sign-in for the rest of the day.
 
-- The NorCal artwork is now the EXE, Windows taskbar and title-bar icon.
-- The system tray offers **Open Queue Launcher** and **Exit**. Left-click restores the launcher.
-- Exit closes the launcher gracefully and leaves managed browser tabs open. Closing the launcher removes its tray icon.
-- Multiple icon sizes are embedded for small tray icons and larger Explorer views; no loose icon file is required.
+- Sign in once, close the app, and reopen it the same day without another Discord authorization page.
+- The saved sign-in expires at local midnight, or earlier if the Discord token expires. Your first sign-in in this version is required because older builds did not save a reusable grant.
+- Owner approval and version controls still run on every launch. Discord identity and NorCal TCG membership are checked silently with the existing grant, so an internet connection is still needed.
+- Windows account encryption protects the saved session. Passwords, refresh tokens and client secrets are not saved. OAuth tokens and identity details do not appear in diagnostic logs.
+- Use tray **Sign out** to clear the saved sign-in or switch accounts. Normal **Exit** keeps today's sign-in. Both leave browser tabs open.
+- The NorCal EXE/taskbar/title-bar/tray icon, live Available RAM display and production exclusion of CAPTCHA auto-click remain included.
 
-Signed version rules, the owner kill switch, seven-day outage grace, Discord membership checks, available RAM display and production-only removal of CAPTCHA auto-click remain in place. The minimum supported version remains 1.15.0; this branding patch is advertised as the latest version.
+A revoked token, non-member account, owner Deny or unsupported app version still blocks operation. If the app stays open across midnight, it continues its normal owner-policy checks; a new Discord authorization is needed on the next launch.
 
-Download **Queue.Launcher.exe** below. This is a single Windows EXE for monitoring Costco queues in Brave. Queue Launcher is independent and not affiliated with or endorsed by Costco. Application development source, obfuscation mappings and signing keys are not distributed. Free local Obfuscar name renaming and string hiding are applied and verified.
+Download **Queue.Launcher.exe** below. It is a single Windows EXE. This independent app supports monitoring Costco queues in Brave and is not affiliated with or endorsed by Costco. Application source, obfuscation mappings and signing keys are not distributed. Free local Obfuscar name renaming and string hiding are applied and verified. New downloads pass checksum verification before older stable releases and tags are removed; local backups and Git history remain.
 
-The new download must pass SHA-256 verification before older stable releases and tags are removed. Both signed access files, local backups and Git history are retained.
-
-SHA-256: `D6408DB2C3516FA6ACAFF6E7311EC80672F51BEAB9A7D87D55E3B82A9B597744`
+SHA-256: `412DE971628F5FAD712BBD061EC88A627FDF8DD57F1FFC207573BFC1C4A6DD80`
