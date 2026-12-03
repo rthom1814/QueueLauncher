@@ -34,7 +34,7 @@ jobs:
           version = manifest['version']
           if not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', version):
               raise SystemExit('Invalid version.')
-          asset = pathlib.Path('release/Private Window Launcher.exe')
+          asset = pathlib.Path('release/Queue Launcher.exe')
           if manifest.get('file') != asset.name:
               raise SystemExit('Unexpected asset name.')
           digest = hashlib.sha256(asset.read_bytes()).hexdigest()
@@ -56,14 +56,52 @@ jobs:
             python3 - <<'PY'
           import json, os, pathlib
           existing = json.loads((pathlib.Path(os.environ['RUNNER_TEMP']) / 'existing-release.json').read_text())
-          assets = [a for a in existing['assets'] if a['name'] == 'Private.Window.Launcher.exe' or a['name'] == 'Private Window Launcher.exe']
+          assets = [a for a in existing['assets'] if a['name'] in ('Queue.Launcher.exe', 'Queue Launcher.exe')]
           if len(assets) != 1 or assets[0].get('digest', '').lower() != 'sha256:' + os.environ['EXPECTED_DIGEST'].lower():
               raise SystemExit('This release tag already exists with different or unverified contents. Nothing was overwritten.')
           print('The exact verified EXE is already published; nothing to change.')
           PY
           else
-            gh release create "$TAG" 'release/Private Window Launcher.exe' \
+            gh release create "$TAG" 'release/Queue Launcher.exe' \
               --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-              --title "Window Launcher $VERSION — Discord sign-in" \
+              --title "Queue Launcher $VERSION — Costco queue support" \
               --notes-file release/notes.md
           fi
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest
+      - name: Verify the published EXE before retiring the old download
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.verified.outputs.tag }}
+          EXPECTED_DIGEST: ${{ steps.verified.outputs.digest }}
+        run: |
+          set -euo pipefail
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" \
+            --pattern 'Queue.Launcher.exe' --dir "$RUNNER_TEMP/published-exe"
+          printf '%s  %s\n' "$EXPECTED_DIGEST" "$RUNNER_TEMP/published-exe/Queue.Launcher.exe" | sha256sum --check
+      - name: Retire only the superseded 1.14.0 EXE download
+        if: steps.verified.outputs.tag == 'v1.14.1'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release view v1.14.0 --repo "$GITHUB_REPOSITORY" --json assets > "$RUNNER_TEMP/previous-release.json"
+          python3 - <<'PY' > "$RUNNER_TEMP/retire-assets.txt"
+          import json, os, pathlib
+          previous = json.loads((pathlib.Path(os.environ['RUNNER_TEMP']) / 'previous-release.json').read_text())
+          for asset in previous['assets']:
+              if asset['name'] in ('Private.Window.Launcher.exe', 'Private Window Launcher.exe'):
+                  print(asset['name'])
+          PY
+          while IFS= read -r asset; do
+            gh release delete-asset v1.14.0 "$asset" --repo "$GITHUB_REPOSITORY" --yes
+          done < "$RUNNER_TEMP/retire-assets.txt"
+          cat > "$RUNNER_TEMP/superseded-notes.md" <<'NOTES'
+          Superseded by [Queue Launcher 1.14.1](https://github.com/rthom1814/QueueLauncher/releases/tag/v1.14.1).
+
+          The old-name EXE download has been retired. Download Queue Launcher from the latest release. This historical tag contains distribution and access-control files, not application development sources.
+          NOTES
+          gh release edit v1.14.0 --repo "$GITHUB_REPOSITORY" \
+            --title 'Window Launcher 1.14.0 — Superseded' --latest=false \
+            --notes-file "$RUNNER_TEMP/superseded-notes.md"

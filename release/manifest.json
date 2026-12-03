@@ -1,8 +1,8 @@
 {
-  "version": "1.14.0",
+  "version": "1.14.1",
   "configuration": "Production",
-  "file": "Private Window Launcher.exe",
-  "sha256": "6AD87290818C5BB8359E0AC63B7E60932C155D948312DAB592267FE874AA5DB0",
+  "file": "Queue Launcher.exe",
+  "sha256": "C411F51540358EEE08DA86A16540E504F5437D00DAC2BE039A58535E097230DA",
   "obfuscation_verified": true,
   "protection": "Obfuscar 2.2.50: metadata renaming and reversible string hiding, verified locally.",
   "application_source_included": false
