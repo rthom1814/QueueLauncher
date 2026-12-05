@@ -1,14 +1,18 @@
-Queue Launcher 1.15.2 remembers your Discord sign-in for the rest of the day.
+Queue Launcher 1.17.1 updates the dashboard, tab protection, settings, and first-launch experience.
 
-- Sign in once, close the app, and reopen it the same day without another Discord authorization page.
-- The saved sign-in expires at local midnight, or earlier if the Discord token expires. Your first sign-in in this version is required because older builds did not save a reusable grant.
-- Owner approval and version controls still run on every launch. Discord identity and NorCal TCG membership are checked silently with the existing grant, so an internet connection is still needed.
-- Windows account encryption protects the saved session. Passwords, refresh tokens and client secrets are not saved. OAuth tokens and identity details do not appear in diagnostic logs.
-- Use tray **Sign out** to clear the saved sign-in or switch accounts. Normal **Exit** keeps today's sign-in. Both leave browser tabs open.
-- The NorCal EXE/taskbar/title-bar/tray icon, live Available RAM display and production exclusion of CAPTCHA auto-click remain included.
+- A compact status display shows the queue-start countdown, next purchase estimate, or an open purchase window with View Tab where available.
+- Open tabs and Stop are separate controls. Stop halts automatic openings and closes only unprotected tabs that still show a CAPTCHA or CAPTCHA timeout when checked. You can open more tabs afterward.
+- Hearts and Shared protect tabs from app closing. Copy/Share copies the current queue link, marks Shared, and focuses Shared With. You can manually uncheck Shared; Uncheck All clears hearts and Shared. Close tabs retains its warning and protection rules.
+- Table columns support reordering in the dashboard and Settings, grouped Shared/Shared With visibility, full-content sizing, and scrolling. Normal table text, including Shared With, is white; links and status indicators keep their colors. The sharing outline stays joined during editing.
+- Recommended defaults open 2 tabs, add 1 per completed CAPTCHA, and pause new tabs below 2.5 GB available RAM. Settings include inline explanations and a summary of the selected behavior.
+- First launch includes a welcome message and safe practice data. Select a practice row to preview its purchase window, queue estimate, countdown, or other status. Reload practice data or reopen the message under Settings → First Launch. Open tabs clears practice data before starting real tabs.
+- Explicit CAPTCHA timeouts appear in the table and diagnostic log. Repeated polling does not duplicate the same timeout event.
+- Preferences and table layout persist across restarts. Practice data, recipient names, hearts, and Shared flags are not saved. Closed tabs are not restored.
 
-A revoked token, non-member account, owner Deny or unsupported app version still blocks operation. If the app stays open across midnight, it continues its normal owner-policy checks; a new Discord authorization is needed on the next launch.
+Leave the recommended settings unchanged until you have used the app during a live drop, then adjust them to suit your needs.
 
-Download **Queue.Launcher.exe** below. It is a single Windows EXE. This independent app supports monitoring Costco queues in Brave and is not affiliated with or endorsed by Costco. Application source, obfuscation mappings and signing keys are not distributed. Free local Obfuscar name renaming and string hiding are applied and verified. New downloads pass checksum verification before older stable releases and tags are removed; local backups and Git history remain.
+Download **Queue.Launcher.exe** below. This is one Windows EXE with embedded assets and notices. Brave and Discord server membership are required. This independent app is not affiliated with or endorsed by Costco.
 
-SHA-256: `412DE971628F5FAD712BBD061EC88A627FDF8DD57F1FFC207573BFC1C4A6DD80`
+Free local Obfuscar name renaming and string hiding were applied and verified. Production browser checks passed for fresh Copy/Share, sample status selection and isolation, ticking countdowns, tab protection, Stop, and restart behavior.
+
+SHA-256: `84BEAAA0C788AE83AE7558435B65704B1E8F2F3F96844120A5D0B672DFE866A0`

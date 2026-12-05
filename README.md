@@ -2,6 +2,17 @@
 
 Queue Launcher is an independent Windows app for monitoring Costco queues in Brave, organizing launcher-managed tabs, and focusing tabs that need attention. It is not affiliated with or endorsed by Costco.
 
+## What's new in 1.17.1
+
+- Compact queue countdown and purchase status with View Tab.
+- Separate Open tabs and Stop controls, plus protected tab closing using hearts and Shared.
+- Reorderable table columns, grouped sharing fields, and readable white table text.
+- First-launch guidance and safe practice data. Selecting a sample row previews its status; Open tabs clears samples before opening real tabs. Reload samples under **Settings → First Launch**.
+- Recommended defaults: 2 initial tabs, 1 additional tab per completed CAPTCHA, and a 2.5 GB minimum available RAM guard. Inline help explains each option.
+- Explicit CAPTCHA timeout records and preserved layout/settings across restarts.
+
+Use the recommended settings during a live drop before adjusting them.
+
 ## Download
 
 [Download the latest Queue Launcher EXE](https://github.com/rthom1814/QueueLauncher/releases/latest/download/Queue.Launcher.exe) or view the [release notes](https://github.com/rthom1814/QueueLauncher/releases/latest).
