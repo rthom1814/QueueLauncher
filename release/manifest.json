@@ -1,20 +1,21 @@
 {
-  "version": "1.17.1",
+  "version": "1.18.0",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "84BEAAA0C788AE83AE7558435B65704B1E8F2F3F96844120A5D0B672DFE866A0",
+  "sha256": "E698908B68987E737CED78B29288FBC097C4344FEFC3AF461FD61AA30CE74A79",
   "obfuscation_verified": true,
-  "protection": "Obfuscar 2.2.50: verified name renaming and string hiding, free/local.",
+  "control_flow_verified": true,
+  "protection": "Obfuscar 2.2.50: verified name renaming and string hiding; free/local control-flow transformation verified.",
   "logo_embedded": true,
   "application_source_included": false,
+  "required_update": true,
   "signed_version_controls": true,
   "production_auto_click_excluded": true,
   "norcal_icon_embedded": true,
   "tray_verified": true,
   "daily_discord_session_verified": true,
   "browser_integration_verified": true,
-  "sample_selection_verified": true,
-  "sample_browser_isolation_verified": true,
-  "table_text_and_editor_verified": true,
-  "captcha_timeout_log_verified": true
+  "clipboard_formats_verified": true,
+  "clipboard_default": "id",
+  "clipboard_preference_persistence_verified": true
 }

@@ -2,6 +2,15 @@
 
 Queue Launcher is an independent Windows app for monitoring Costco queues in Brave, organizing launcher-managed tabs, and focusing tabs that need attention. It is not affiliated with or endorsed by Costco.
 
+## What's new in 1.18.0
+
+This is a **required update**. After the new EXE download is verified, earlier versions show **Update required** with a download button.
+
+- The column and button are both named **Copy**.
+- Choose **Queue ID** (default), **With Prefix**, or **Full URL** under **Settings → Clipboard**.
+- With Prefix copies `&q=` followed by the current queue ID. Full URL copies the complete current browser URL followed by `&q=` and that ID.
+- **Clipboard Example** previews the selection. The format saves automatically and Copy keeps the existing Shared and tab protection behavior.
+
 ## What's new in 1.17.1
 
 - Compact queue countdown and purchase status with View Tab.
