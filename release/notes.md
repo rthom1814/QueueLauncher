@@ -1,14 +1,14 @@
-Queue Launcher 1.18.0 is a required update adding Clipboard settings.
+Queue Launcher 1.18.1 corrects the Settings tab order.
 
-- Both the table column and its button are now named **Copy**.
-- **Settings → Clipboard** offers **Queue ID** (default), **With Prefix**, and **Full URL**, in that order.
-- Queue ID copies only the current ID. With Prefix copies `&q=` followed by the current ID. Full URL copies the complete current browser URL followed by `&q=` and the current ID.
-- **Clipboard Example** changes with the selected format and uses the supplied Costco queue example. Your format saves automatically; existing installations start with Queue ID.
-- Copy continues to read fresh page data. A successful copy marks Shared and focuses Shared With. Existing tab protection and closing rules are retained.
-- This release requires earlier versions to update. The signed minimum version advances only after the new EXE download passes checksum verification.
+- Settings now appear as **Queue → Table → Clipboard → First Launch**.
+- **First Launch** stays at the far right. Native and protected build checks enforce that order.
+- Clipboard formats, Copy behavior, saved preferences, and tab protection remain available.
+- Release checks now require an active Microsoft Defender scan of the exact protected EXE, using refreshed security intelligence. The release checksum must match the scan report.
 
-Download **Queue.Launcher.exe** below. The distribution is a single Windows EXE with embedded assets and notices. Brave and Discord server membership are required. This independent app is not affiliated with or endorsed by Costco.
+This is a required update. The signed minimum version advances only after the published EXE download passes checksum verification. Earlier downloads and version tags are retired afterward; local development checkpoints are preserved.
 
-Free local Obfuscar name renaming and string hiding were applied and verified. Production checks passed for all three Copy formats, settings persistence, current page data, browser isolation, tab protection, and signed required-update behavior.
+Download **Queue.Launcher.exe** below. This is one Windows EXE with embedded assets and notices. Brave and Discord server membership are required. This independent app is not affiliated with or endorsed by Costco.
 
-SHA-256: `E698908B68987E737CED78B29288FBC097C4344FEFC3AF461FD61AA30CE74A79`
+Free local Obfuscar name renaming and string hiding were applied and verified. Production behavior checks and the local Defender scan passed. Keep Defender security intelligence current.
+
+SHA-256: `31EBFFB4D14E63B6930A4DF96E2830F0C35190FFFE26509802871D63AB370FC7`

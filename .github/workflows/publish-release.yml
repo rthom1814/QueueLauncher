@@ -43,6 +43,10 @@ jobs:
           digest = hashlib.sha256(asset.read_bytes()).hexdigest()
           if digest.lower() != manifest['sha256'].lower():
               raise SystemExit('Artifact checksum mismatch; no release will be published.')
+          scan = manifest.get('defender_scan') or {}
+          if (manifest.get('defender_scan_verified') is not True or scan.get('verified') is not True
+              or str(scan.get('sha256', '')).lower() != digest.lower() or scan.get('detections') != 0):
+              raise SystemExit('The exact release EXE must have a verified Defender scan.')
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
               output.write(f'version={version}\ntag=v{version}\ndigest={digest}\nrequired_update={str(manifest.get("required_update") is True).lower()}\n')
           PY
