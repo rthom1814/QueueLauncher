@@ -1,74 +1,54 @@
 # Queue Launcher
 
-Queue Launcher is an independent Windows app for monitoring Costco queues in Brave, organizing launcher-managed tabs, and focusing tabs that need attention. It is not affiliated with or endorsed by Costco.
+Queue Launcher is an independent Windows app for monitoring Costco queues in Brave, organizing launcher-managed tabs, and focusing tabs that need attention. It is not affiliated with or endorsed by Costco, Brave, or Discord.
 
-## What's new in 1.18.3
+## What's new in 1.19.1
 
-- **Settings → About** includes copyright/ownership wording for [SU]Hanniballs, the independent-app notice, disclaimer, Discord sign-in explanation, [Discord contact](https://discord.com/users/347219600494166017), and embedded third-party notices.
-- **Sign out** is visible below the window's X on Dashboard and Settings. It clears the saved Discord sign-in and closes Queue Launcher while leaving browser tabs and settings intact. The tray Sign out action remains available.
-- **First Launch** remains the far-right Settings tab.
-- **Required update:** the minimum becomes **1.18.3** after the public download is verified.
+- A redesigned dashboard with monitoring status in the navigation, an attention card, queue estimates, and two filters: In Queue and Protected.
+- Reported wait and Progress sort numerically. Click a header again to reverse the order; sorting survives refreshes and restarts. Progress percentages and Queue ID are visible by default.
+- Adjustable row height: use up/down arrows or type 22–100 pixels. The new default is 28 pixels. Dashboard and Table settings stay synchronized. Copy and Keep tab use matching muted borders.
+- Settings are Queue, Table, Clipboard, and About. Practice mode, sample tabs, recommended settings, and welcome guidance are under About → Getting started.
+- Stop opening stops adding tabs and keeps existing tabs open. CAPTCHA cleanup and closing unprotected tabs are separate actions. Shared tabs and favorites are protected. Clearing marks also clears recipient names and offers Undo until cleanup or a session/practice change.
+- When every active tab freshly and repeatedly reports The Event Has Ended, new tab opening stops, the status badge and attention card turn red, and existing browser tabs remain open. Partial, missing, disconnected, or uncertain observations do not end other queues.
+- Startup checks for Brave. If missing, choose Install Brave, Check again, or Exit.
+- Queue defaults: both focus options enabled, 2 initial tabs, 1 additional tab per completed CAPTCHA, RAM guard enabled at 2.5 GB, Queue ID clipboard format, Standard text, and status announcements enabled.
 
-## What's new in 1.18.2
+## Optional update
 
-- **Settings → About** shows the app version, description, requirements, and permanent links for instructions, release notes, and downloads.
-- Settings are ordered **Queue → Table → Clipboard → About → First Launch**, with First Launch always last.
-- The required minimum remains 1.18.1.
+Version 1.19.1 is optional for currently supported installations. The minimum supported version remains 1.18.3; explicitly blocked or older unsupported versions still require an update.
 
-## What's new in 1.18.1
+Existing versions show Update available in the window title when they check the new signed release information at startup. Download from the link below or Settings → About. Version 1.19.1 adds an Update available popup for future newer releases: Download update opens the official download, and Not now keeps using the current supported version. Closing the popup or pressing Escape also continues. Downloading never replaces a running app automatically.
 
-- Settings are ordered **Queue → Table → Clipboard → First Launch**, with First Launch always at the far right.
-- Native and protected builds verify the order before release.
-- The exact protected EXE must pass Microsoft Defender scanning with refreshed security intelligence before publication.
+## Download and setup
 
-This is a required update. The minimum version advances after the new download passes checksum verification.
+[Download the latest Queue Launcher EXE](https://github.com/rthom1814/QueueLauncher/releases/latest/download/Queue.Launcher.exe), or view the [release notes](https://github.com/rthom1814/QueueLauncher/releases/latest).
 
-## What's new in 1.18.0
+The distribution is one Windows EXE with embedded assets, notices, and helpers. Install Brave separately if needed. Sign in with a Discord account that belongs to NorCal TCG; signed owner approval is also required. A macOS build is not available.
 
-This is a **required update**. After the new EXE download is verified, earlier versions show **Update required** with a download button.
+Close the previous launcher before running the replacement. Normal X/Exit preserves settings, today's saved sign-in, and existing browser tabs. Do not run two launcher versions together. Transient sharing marks and recipient names are not restored after restart; closed tabs are never reopened automatically.
 
-- The column and button are both named **Copy**.
-- Choose **Queue ID** (default), **With Prefix**, or **Full URL** under **Settings → Clipboard**.
-- With Prefix copies `&q=` followed by the current queue ID. Full URL copies the complete current browser URL followed by `&q=` and that ID.
-- **Clipboard Example** previews the selection. The format saves automatically and Copy keeps the existing Shared and tab protection behavior.
+Recommended live-drop settings are 2 initial tabs, 1 per completed CAPTCHA, and a 2.5 GB minimum available RAM guard. Low RAM pauses new tabs and resumes when memory recovers; existing tabs remain open.
 
-## What's new in 1.17.1
+## Clipboard and protection
 
-- Compact queue countdown and purchase status with View Tab.
-- Separate Open tabs and Stop controls, plus protected tab closing using hearts and Shared.
-- Reorderable table columns, grouped sharing fields, and readable white table text.
-- First-launch guidance and safe practice data. Selecting a sample row previews its status; Open tabs clears samples before opening real tabs. Reload samples under **Settings → First Launch**.
-- Recommended defaults: 2 initial tabs, 1 additional tab per completed CAPTCHA, and a 2.5 GB minimum available RAM guard. Inline help explains each option.
-- Explicit CAPTCHA timeout records and preserved layout/settings across restarts.
-
-Use the recommended settings during a live drop before adjusting them.
-
-## Download
-
-[Download the latest Queue Launcher EXE](https://github.com/rthom1814/QueueLauncher/releases/latest/download/Queue.Launcher.exe) or view the [release notes](https://github.com/rthom1814/QueueLauncher/releases/latest).
-
-The release is a single EXE. Install Brave separately if needed. Sign in with Discord using an account that belongs to the configured server; signed owner approval is also required. Existing settings and tab sessions carry over from the previous app name. A macOS build is not available yet.
+Settings → Clipboard offers Queue ID (default), With Prefix, and Full URL. With Prefix copies `&q=` followed by the current queue ID. Full URL copies the current browser URL followed by that queue ID. Clipboard Example previews the format. Copy reads the live tab, marks it Shared, and lets you enter a recipient. Favorites and Shared tabs stay open during cleanup.
 
 ## Access and privacy
 
-Owner approval is checked at startup and daily while running. During temporary GitHub outages, a previously verified Allow can be used until its original seven-day expiry. A signed Deny or expired approval stops launcher operations. Discord sign-in still requires access to Discord.
+Owner approval is checked at startup and daily while running. During temporary GitHub outages, a previously verified Allow can be used until its original seven-day expiry. Signed Deny or expired approval stops operations while preserving browser tabs. Discord sign-in still requires connectivity to Discord.
 
-This public repository holds the protected application distribution, release information, and signed-access publishing helpers. Application development sources, obfuscation mappings, and private signing keys are not included. Obfuscar name renaming and string hiding are verified locally before publishing.
+Discord sign-in opens in your browser. Queue Launcher uses your Discord profile to verify identity and NorCal TCG server membership. Your Discord password is never shared with the app. If you close authorization early, select Sign in with Discord again for a fresh attempt.
 
-Discord sign-in opens in your browser. Queue Launcher uses your Discord profile to verify your identity and confirm NorCal TCG server membership. Your Discord password is never shared with the app.
+A successful sign-in is remembered until local midnight or earlier token expiry on the same Windows account. Reopening that day checks owner approval, identity, and membership silently. The saved grant uses Windows account encryption. Passwords, refresh tokens, and client secrets are not saved. Tokens are not written to diagnostic logs. Sign out clears the saved grant and closes the launcher while preserving browser tabs and settings; normal X/Exit preserves today's sign-in.
 
-If you close the Discord authorization page before finishing, click **Sign in with Discord** again in Queue Launcher. The same button starts a fresh sign-in attempt.
+Settings → About includes [SU]Hanniballs ownership/copyright terms, the independent-app notice, disclaimer, [Discord contact](https://discord.com/users/347219600494166017), and embedded third-party notices.
 
-Publishing automatically removes superseded stable launcher releases and their version tags after the new EXE download passes SHA-256 verification. The latest download link always points to the current release.
+## Version controls and publishing
 
-## Version controls (1.15 and later)
+The owner edits [owner-access.json](owner-access.json). Allow remains the master switch. minimum_version requires an update, latest_version identifies the available release, and blocked_versions lists individual unsupported releases. These controls are signed and checked by the app. Optional updates do not raise the minimum supported version.
 
-The owner edits [owner-access.json](owner-access.json). The existing `allow` switch remains the master switch. `minimum_version` requires an update, `latest_version` identifies the current release, and `blocked_versions` lists individual releases that must stop. Unsupported releases show **Update required** with a **Download update** button. Checks run at startup and daily while running; temporary GitHub outages retain only the original seven-day signed approval. First use of the new version-aware policy requires a successful online check.
+Both signed files are retained: access.json for legacy clients and v2/access.json for version-aware clients. legacy_allow remains false after the verified migration. Do not edit generated signatures manually; the workflow signs the owner's controls daily.
 
-Both signed access files are retained: the original `access.json` serves older clients, and `v2/access.json` carries the signed version rules. `legacy_allow` stays false after the verified migration so older applications cannot resume operation. Do not manually edit generated access files; a scheduled workflow signs the owner's controls daily. Production releases do not contain the development CAPTCHA auto-click feature.
+Publishing verifies the locally protected production EXE, downloads the new public release, and checks SHA-256 before updating the signed version information and retiring older stable releases/tags. Current and newer releases are retained. Local development sources, checkpoints, prior verified EXEs, and Git commit history remain preserved.
 
-## Daily Discord sign-in
-
-In version 1.15.2 and later, a successful Discord sign-in is remembered until local midnight (or earlier token expiry) on the same Windows account. Reopening that day skips the Discord authorization page. Owner approval/version rules and Discord identity/server membership are still checked silently, so a connection to Discord is required.
-
-The saved session is encrypted with Windows account protection. Your password, refresh token and client secret are not saved; tokens are not written to diagnostic logs. Use **Sign out** below the window's X or in the tray menu to clear the saved sign-in and close the app. Browser tabs and launcher settings remain intact. Normal X/**Exit** preserves today's sign-in. Sign in once after installing this update to establish the daily session.
+This public repository contains the protected distribution, release information, and access-publishing helpers. Application development sources, obfuscation mappings, and private signing keys are excluded. Free local Obfuscar name renaming and string hiding and a separate control-flow transformation are verified before publication. Native/protected behavior, isolated real-Brave fixtures, and Microsoft Defender scanning of the exact EXE are required. Production excludes development CAPTCHA auto-click functionality.
