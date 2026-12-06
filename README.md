@@ -2,6 +2,12 @@
 
 Queue Launcher is an independent Windows app for monitoring Costco queues in Brave, organizing launcher-managed tabs, and focusing tabs that need attention. It is not affiliated with or endorsed by Costco.
 
+## What's new in 1.18.2
+
+- **Settings → About** shows the app version, description, requirements, and permanent links for instructions, release notes, and downloads.
+- Settings are ordered **Queue → Table → Clipboard → About → First Launch**, with First Launch always last.
+- The required minimum remains 1.18.1.
+
 ## What's new in 1.18.1
 
 - Settings are ordered **Queue → Table → Clipboard → First Launch**, with First Launch always at the far right.

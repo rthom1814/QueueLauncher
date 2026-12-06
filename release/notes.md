@@ -1,14 +1,14 @@
-Queue Launcher 1.18.1 corrects the Settings tab order.
+Queue Launcher 1.18.2 adds an About tab under Settings.
 
-- Settings now appear as **Queue → Table → Clipboard → First Launch**.
-- **First Launch** stays at the far right. Native and protected build checks enforce that order.
-- Clipboard formats, Copy behavior, saved preferences, and tab protection remain available.
-- Release checks now require an active Microsoft Defender scan of the exact protected EXE, using refreshed security intelligence. The release checksum must match the scan report.
+- **About** shows the current app version, description, Brave/Discord requirements, and independent-app notice.
+- Permanent links open the Read Me, latest release notes, and latest download.
+- Settings are ordered **Queue → Table → Clipboard → About → First Launch**. First Launch stays at the far right.
+- Native and protected checks verify the version, link destinations, tab order, and layout.
 
-This is a required update. The signed minimum version advances only after the published EXE download passes checksum verification. Earlier downloads and version tags are retired afterward; local development checkpoints are preserved.
+The required minimum remains 1.18.1. This release updates the latest download without requiring another upgrade for users already on 1.18.1.
 
 Download **Queue.Launcher.exe** below. This is one Windows EXE with embedded assets and notices. Brave and Discord server membership are required. This independent app is not affiliated with or endorsed by Costco.
 
-Free local Obfuscar name renaming and string hiding were applied and verified. Production behavior checks and the local Defender scan passed. Keep Defender security intelligence current.
+Free local Obfuscar name renaming and string hiding were applied and verified. Production checks and a local Defender scan of the exact EXE passed. Keep Defender security intelligence current.
 
-SHA-256: `31EBFFB4D14E63B6930A4DF96E2830F0C35190FFFE26509802871D63AB370FC7`
+SHA-256: `7DCBA7CCAE1F84983830C9DB1FFEBD7F12CC680540426632BD393EBC2F6FD5FE`
