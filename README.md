@@ -2,6 +2,13 @@
 
 Queue Launcher is an independent Windows app for monitoring Costco queues in Brave, organizing launcher-managed tabs, and focusing tabs that need attention. It is not affiliated with or endorsed by Costco.
 
+## What's new in 1.18.3
+
+- **Settings → About** includes copyright/ownership wording for [SU]Hanniballs, the independent-app notice, disclaimer, Discord sign-in explanation, [Discord contact](https://discord.com/users/347219600494166017), and embedded third-party notices.
+- **Sign out** is visible below the window's X on Dashboard and Settings. It clears the saved Discord sign-in and closes Queue Launcher while leaving browser tabs and settings intact. The tray Sign out action remains available.
+- **First Launch** remains the far-right Settings tab.
+- **Required update:** the minimum becomes **1.18.3** after the public download is verified.
+
 ## What's new in 1.18.2
 
 - **Settings → About** shows the app version, description, requirements, and permanent links for instructions, release notes, and downloads.
@@ -64,4 +71,4 @@ Both signed access files are retained: the original `access.json` serves older c
 
 In version 1.15.2 and later, a successful Discord sign-in is remembered until local midnight (or earlier token expiry) on the same Windows account. Reopening that day skips the Discord authorization page. Owner approval/version rules and Discord identity/server membership are still checked silently, so a connection to Discord is required.
 
-The saved session is encrypted with Windows account protection. Your password, refresh token and client secret are not saved; tokens are not written to diagnostic logs. Use the tray's **Sign out** to clear the saved sign-in or switch accounts. Normal **Exit** preserves today's sign-in. Sign in once after installing this update to establish the daily session.
+The saved session is encrypted with Windows account protection. Your password, refresh token and client secret are not saved; tokens are not written to diagnostic logs. Use **Sign out** below the window's X or in the tray menu to clear the saved sign-in and close the app. Browser tabs and launcher settings remain intact. Normal X/**Exit** preserves today's sign-in. Sign in once after installing this update to establish the daily session.
