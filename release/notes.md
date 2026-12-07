@@ -1,16 +1,15 @@
-Queue Launcher 1.19.1 brings the approved dashboard redesign and more compact, customizable queue tables.
+Queue Launcher 1.20.0 adds optional automatic icon-challenge screenshots.
 
-- Monitoring status is in the navigation; In Queue and Protected are the only filters. About → Getting started contains practice mode and welcome guidance.
-- Progress percentages and Queue ID are restored by default. Reported wait and Progress sort numerically, and the selected sort survives updates/restarts.
-- Row height replaces the density dropdown: arrows or direct input select 22–100 pixels, with a 28-pixel default. Copy now matches Keep tab's muted border.
-- Stop opening keeps browser tabs open. Separate cleanup actions preserve favorites and Shared tabs. Clearing protection includes recipient names and offers Undo.
-- Confirmed The Event Has Ended on every active tab stops new openings and turns the badge/card red without closing existing tabs.
-- Brave is checked at startup, with Install Brave, Check again, and Exit when missing.
+- **Settings → Queue → Save icon challenge screenshots** defaults to enabled and saves the user's preference.
+- Captures a local PNG of each managed browser tab's viewport when a visible icon/image-selection puzzle appears. Initial checkbox-only, audio, hidden and offscreen screens are skipped.
+- Suppresses duplicate captures while a puzzle remains displayed, and supports new appearances, navigation, embedded puzzles and background tabs.
+- **Open screenshot folder** opens local captures organized by date, with tab numbers and UTC timestamps in their file names.
+- Capture operates independently from queue refreshes, preserves the selected tab, and does not run in practice mode. Screenshots stay on the user's PC.
 
-**Optional update:** the minimum supported version stays 1.18.3. Existing clients show Update available in the title after their startup check. This release adds a Download update / Not now popup for future newer releases. Unsupported or explicitly blocked versions still require an update.
+**Optional update:** the minimum supported version remains **1.18.3**. Supported users may choose Download update or Not now. Unsupported or explicitly blocked versions still require an update.
 
-Download **Queue.Launcher.exe** below. Close the old launcher before running the replacement. This is a single Windows EXE with embedded assets and notices; settings and browser tabs remain intact. Brave, Discord server membership, and signed owner approval are required.
+Download **Queue.Launcher.exe** below. Close the old launcher before running the replacement. This is a single Windows EXE with embedded assets and notices. Settings and browser tabs remain intact. Brave, Discord server membership and signed owner approval are required.
 
-Free local Obfuscar name renaming/string hiding and control-flow transformation were applied and verified. Native/protected checks, real local Brave checks, and the exact-artifact Defender scan passed.
+Free local Obfuscar name renaming/string hiding and control-flow transformation were applied and verified. Native/protected tests, synthetic local Brave puzzle checks, existing browser regressions and the exact-artifact Defender scan passed.
 
-SHA-256: `60507EA559351069FCDA7F5CEC76826BC1AF8573E3BF8AD358E622DA658DFDF6`
+SHA-256: `E98D075E73310E410ECFEC574DB5B49C088C5099F34037EB24AB07AEB5039431`
