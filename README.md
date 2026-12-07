@@ -29,6 +29,16 @@ Close the previous launcher before running the replacement. Normal X/Exit preser
 
 Recommended live-drop settings are 2 initial tabs, 1 per completed CAPTCHA, and a 2.5 GB minimum available RAM guard. Low RAM pauses new tabs and resumes when memory recovers; existing tabs remain open.
 
+## Local browser-control connection
+
+Queue Launcher starts its managed Brave window with `--remote-debugging-address=127.0.0.1` and a `--remote-debugging-port` value.
+
+- **127.0.0.1** is the loopback address, meaning this computer. It keeps the browser-control connection local to your PC.
+- **remote-debugging-port** specifies the local port Queue Launcher uses to connect to that Brave window.
+- Through the [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/), the launcher reads queue status, reported wait times, and Queue IDs, and opens, focuses, or closes launcher-managed tabs.
+
+Despite the word "remote," the launcher connects locally. These flags leave your public browsing IP and normal website connections unchanged.
+
 ## Clipboard and protection
 
 Settings → Clipboard offers Queue ID (default), With Prefix, and Full URL. With Prefix copies `&q=` followed by the current queue ID. Full URL copies the current browser URL followed by that queue ID. Clipboard Example previews the format. Copy reads the live tab, marks it Shared, and lets you enter a recipient. Favorites and Shared tabs stay open during cleanup.
