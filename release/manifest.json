@@ -1,8 +1,8 @@
 {
-  "version": "1.20.0",
+  "version": "1.20.1",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "E98D075E73310E410ECFEC574DB5B49C088C5099F34037EB24AB07AEB5039431",
+  "sha256": "8F40D472EF1AA9C019FFB2E40C38A1049DF779E469CC8F1B8C76A3AE3EBA345B",
   "obfuscation_verified": true,
   "control_flow_verified": true,
   "protection": "Verified free local ConfuserEx control flow and Obfuscar 2.2.50 name renaming/string hiding.",
@@ -23,13 +23,13 @@
   "signout_preserves_browser_tabs_verified": true,
   "defender_scan_verified": true,
   "defender_scan": {
-    "engineVersion": "1.1.26100.4",
+    "engineVersion": "1.1.26110.6",
     "detections": 0,
-    "signatureUpdated": "2026-12-06T22:27:40.0000000Z",
-    "scannedAt": "2026-12-07T04:20:39.6183278Z",
+    "signatureUpdated": "2026-12-09T13:33:10.0000000Z",
+    "scannedAt": "2026-12-09T21:13:36.8636929Z",
     "customScanCompleted": true,
-    "signatureVersion": "1.463.645.0",
-    "sha256": "E98D075E73310E410ECFEC574DB5B49C088C5099F34037EB24AB07AEB5039431",
+    "signatureVersion": "1.465.20.0",
+    "sha256": "8F40D472EF1AA9C019FFB2E40C38A1049DF779E469CC8F1B8C76A3AE3EBA345B",
     "realTimeProtectionEnabled": true,
     "verified": true,
     "file": "Queue Launcher.exe"
@@ -39,5 +39,10 @@
   "icon_challenge_screenshot_preference_verified": true,
   "icon_challenge_screenshot_browser_checks_verified": true,
   "checkbox_only_screenshots_excluded": true,
-  "background_capture_selection_preserved": true
+  "background_capture_selection_preserved": true,
+  "browser_zoom_verified": true,
+  "browser_zoom_browser_checks_verified": true,
+  "browser_zoom_default": 100,
+  "browser_zoom_minimum": 50,
+  "browser_zoom_maximum": 500
 }

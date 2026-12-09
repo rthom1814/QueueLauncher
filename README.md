@@ -2,6 +2,14 @@
 
 Queue Launcher is an independent Windows app for monitoring Costco queues in Brave, organizing launcher-managed tabs, and focusing tabs that need attention. It is not affiliated with or endorsed by Costco, Brave, or Discord.
 
+## What's new in 1.20.1
+
+- **Browser zoom** sits below **Open tabs / Stop opening** on the dashboard.
+- Choose 50%, 67%, 75%, 80%, 90%, 100%, 110%, 125%, 150%, 175%, 200%, 250%, 300%, 400%, or 500%. The default is 100%; the selection saves automatically between launches.
+- Applies native Brave page zoom when opening tabs, including automatic additions. Zoom continues across refreshes and navigation.
+- Brave shares zoom across its container tabs, so existing launcher-managed tabs may resize when the new choice is applied. The personal Brave profile is separate. This setting changes page content; the browser toolbar keeps its normal size.
+- This is an **optional update**. The minimum supported version remains **1.18.3**.
+
 ## What's new in 1.20.0
 
 - **Settings → Queue → Save icon challenge screenshots** is enabled by default. Turning it off is saved.
@@ -24,7 +32,7 @@ Queue Launcher is an independent Windows app for monitoring Costco queues in Bra
 
 ## Optional update
 
-Version 1.20.0 is optional for currently supported installations. The minimum supported version remains 1.18.3; explicitly blocked or older unsupported versions still require an update.
+Version 1.20.1 is optional for currently supported installations. The minimum supported version remains 1.18.3; explicitly blocked or older unsupported versions still require an update.
 
 Existing versions show Update available in the window title when they check the new signed release information at startup. Download from the link below or Settings → About. Version 1.19.1 adds an Update available popup for future newer releases: Download update opens the official download, and Not now keeps using the current supported version. Closing the popup or pressing Escape also continues. Downloading never replaces a running app automatically.
 
