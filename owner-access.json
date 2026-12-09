@@ -2,7 +2,7 @@
   "server_id": "1546565418896859206",
   "allow": true,
   "minimum_version": "1.18.3",
-  "latest_version": "1.20.1",
+  "latest_version": "1.20.2",
   "blocked_versions": [],
   "legacy_allow": false
 }
