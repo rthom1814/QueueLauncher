@@ -1,8 +1,8 @@
 {
-  "version": "1.20.1",
+  "version": "1.20.2",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "8F40D472EF1AA9C019FFB2E40C38A1049DF779E469CC8F1B8C76A3AE3EBA345B",
+  "sha256": "5C813ED2414C1FCB2BE5FC24F51F6F1BC2475D8BFB3D283E3C4499AE622DE0DD",
   "obfuscation_verified": true,
   "control_flow_verified": true,
   "protection": "Verified free local ConfuserEx control flow and Obfuscar 2.2.50 name renaming/string hiding.",
@@ -26,10 +26,10 @@
     "engineVersion": "1.1.26110.6",
     "detections": 0,
     "signatureUpdated": "2026-12-09T13:33:10.0000000Z",
-    "scannedAt": "2026-12-09T21:13:36.8636929Z",
+    "scannedAt": "2026-12-09T21:38:10.6948316Z",
     "customScanCompleted": true,
     "signatureVersion": "1.465.20.0",
-    "sha256": "8F40D472EF1AA9C019FFB2E40C38A1049DF779E469CC8F1B8C76A3AE3EBA345B",
+    "sha256": "5C813ED2414C1FCB2BE5FC24F51F6F1BC2475D8BFB3D283E3C4499AE622DE0DD",
     "realTimeProtectionEnabled": true,
     "verified": true,
     "file": "Queue Launcher.exe"
@@ -44,5 +44,9 @@
   "browser_zoom_browser_checks_verified": true,
   "browser_zoom_default": 100,
   "browser_zoom_minimum": 50,
-  "browser_zoom_maximum": 500
+  "browser_zoom_maximum": 500,
+  "offline_zoom_test_verified": true,
+  "offline_zoom_test_browser_checks_verified": true,
+  "offline_zoom_test_embedded": true,
+  "offline_zoom_test_isolated_session": true
 }
