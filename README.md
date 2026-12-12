@@ -8,7 +8,15 @@ Queue Launcher monitors launcher-managed Costco queues in Brave and can auto-lau
 
 The distribution is one Windows EXE with embedded assets, helpers, and third-party notices. Brave Browser is required. A macOS version is not available.
 
-## New in 1.22.1
+## New in 1.22.5
+
+- Opening settings sits beside the Product URL heading. The shorter URL field, Open tabs, Stop opening, Browser zoom, Test and Save Browser Size share a row when space allows, with the saved-size indication below.
+- The unused gap above Queues is removed. Narrow and short windows retain a usable queue table and scroll to reach lower controls; enlarging the window clears unnecessary scrolling.
+- **Save Browser Size** remembers the dedicated offline Test window's dimensions and display scaling for future managed browser windows. Existing windows retain their manual size. Window position is not saved in this version.
+- Radar reports live, reconnecting, offline, sign-in-required and access-denied states. Connection failures retry the saved profile and can restart the dedicated Radar browser while preserving retailer tabs. Settings shows verification/heartbeat history and an optional connection-warning sound.
+- Website session expiration still requires signing in again. Recovery and local failure tests do not establish overnight uptime or authenticated production ping delivery.
+
+## Retained dashboard features
 
 - One **Queues** view lists every open managed tab: short and long waits, CAPTCHA, purchase pages, unknown states, and unreported waits. The count updates as tabs open or close.
 - A compact Product URL panel gives more room to the queue table. Opening details, Opening settings, Browser zoom, and Test remain accessible and wrap on smaller windows.
@@ -50,7 +58,7 @@ Dashboard **Copy** reads the live tab and writes directly to the clipboard. A ch
 
 ## Optional updates
 
-Version **1.22.1** is an optional update. The minimum supported version remains **1.18.3**; older unsupported or explicitly blocked versions still require an update. Supported clients may choose **Download update** or **Not now** when offered a newer release. Downloading does not replace a running app automatically.
+Version **1.22.5** is an optional update. The minimum supported version remains **1.18.3**; older unsupported or explicitly blocked versions still require an update. Supported clients may choose **Download update** or **Not now** when offered a newer release. Downloading does not replace a running app automatically.
 
 ## Access and privacy
 

@@ -1,7 +1,11 @@
-Queue Launcher 1.22.1 brings a simpler dashboard and the Drop Radar update.
+Queue Launcher 1.22.5 aligns the launch controls with the approved layout, fixes queue visibility during resizing, and adds saved browser dimensions and Radar recovery.
 
 - **Queues** is now one view for every open managed tab, including CAPTCHA, purchase pages, long waits, and unknown or unreported states.
-- The Product URL panel is shorter, giving more space to the queue table. Opening settings, Browser zoom, and Test remain available and wrap on smaller windows.
+- **Opening settings** is beside the Product URL heading. The shorter URL field, Open tabs, Stop opening, **Browser zoom**, **Test**, and **Save Browser Size** share a row when space allows; the saved-size indication appears below.
+- Removed the unused gap above Queues. Narrow/short windows retain a usable table and scroll to reach lower controls. Enlarging the window clears stale scroll extents.
+- Choose zoom, select **Test**, resize the separate offline browser window, then select **Save Browser Size**. Future managed windows use its saved dimensions and display scaling. Existing windows keep their manually adjusted size. Window position is not saved in this version.
+- Radar distinguishes live, reconnecting, offline, sign-in-required, and access-denied states. Connection failures retry the saved profile and can restart the dedicated Radar browser without closing retailer tabs. Verification/heartbeat history and an optional warning sound are available in Settings.
+- Recovery does not extend website session expiration. Authenticated production ping delivery and an overnight soak remain unverified; local failure fixtures do not establish production uptime.
 - Drop Radar alerts for **Costco and Pokémon Center are provided by NorCal TCG Discord**. Sign-in stays inside the app; the authenticated headless Brave session supplies the feed. No feed API key is used.
 - Settings navigation is faster. Clipboard has an expanding preview and editable personal Instructions with locked, dynamic product URL and Queue ID markers. Dashboard Copy writes directly and confirms success for ten seconds.
 - Costco opening supports **Open [x] tabs when [x] CAPTCHA tabs remain**; recommended values are **2 when 1 remains**. The RAM guard and Pokémon Center's fixed one-tab limit remain enforced.
@@ -13,6 +17,6 @@ Queue Launcher 1.22.1 brings a simpler dashboard and the Drop Radar update.
 
 Download **Queue.Launcher.exe** below. Close the previous launcher and run the download to update. Settings and existing retailer tabs are preserved. Windows, Brave, verified website/Discord access, and signed owner approval remain required.
 
-The single EXE embeds its assets and notices. Free local control-flow protection and Obfuscar name renaming/string hiding were applied and verified. Native/protected checks, isolated real-Brave queue fixtures, and a Microsoft Defender scan of the exact EXE passed.
+The single EXE embeds its assets and notices. Free local ConfuserEx control flow and Obfuscar name renaming/string hiding were applied and verified. Native and protected builds each passed 84 saved-size/layout assertions and 496 queue viewport assertions, alongside Radar recovery, isolated real-Brave regressions and a Microsoft Defender scan of the exact EXE.
 
-SHA-256: `03634F319831E848085ADE2F2D72FCC46CA0DC0FBADB7050C33487B05F5E294C`
+SHA-256: `2A75275C2C0CFF8AF7BBDCBBE09EA32CCF60F637A6BB1630F4E1768901779EE5`
