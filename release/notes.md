@@ -1,22 +1,18 @@
-Queue Launcher 1.22.5 aligns the launch controls with the approved layout, fixes queue visibility during resizing, and adds saved browser dimensions and Radar recovery.
+Queue Launcher 1.22.6 adds queue donations, a donated-queue exit warning, and saved browser size and position.
 
-- **Queues** is now one view for every open managed tab, including CAPTCHA, purchase pages, long waits, and unknown or unreported states.
-- **Opening settings** is beside the Product URL heading. The shorter URL field, Open tabs, Stop opening, **Browser zoom**, **Test**, and **Save Browser Size** share a row when space allows; the saved-size indication appears below.
-- Removed the unused gap above Queues. Narrow/short windows retain a usable table and scroll to reach lower controls. Enlarging the window clears stale scroll extents.
-- Choose zoom, select **Test**, resize the separate offline browser window, then select **Save Browser Size**. Future managed windows use its saved dimensions and display scaling. Existing windows keep their manually adjusted size. Window position is not saved in this version.
-- Radar distinguishes live, reconnecting, offline, sign-in-required, and access-denied states. Connection failures retry the saved profile and can restart the dedicated Radar browser without closing retailer tabs. Verification/heartbeat history and an optional warning sound are available in Settings.
-- Recovery does not extend website session expiration. Authenticated production ping delivery and an overnight soak remain unverified; local failure fixtures do not establish production uptime.
-- Drop Radar alerts for **Costco and Pokémon Center are provided by NorCal TCG Discord**. Sign-in stays inside the app; the authenticated headless Brave session supplies the feed. No feed API key is used.
-- Settings navigation is faster. Clipboard has an expanding preview and editable personal Instructions with locked, dynamic product URL and Queue ID markers. Dashboard Copy writes directly and confirms success for ten seconds.
-- Costco opening supports **Open [x] tabs when [x] CAPTCHA tabs remain**; recommended values are **2 when 1 remains**. The RAM guard and Pokémon Center's fixed one-tab limit remain enforced.
-- Alarm settings include playback duration, dismissal by a keypress or mouse click anywhere on the computer, and editable Do Not Disturb hours, defaulting to **8:00 PM–7:30 AM**.
-- Setup identifies existing installation folders and versions. Program Files remains the default; its updates require Windows approval. The optional per-user install supports updates without administrator prompts.
-- Dev hides again on every app restart while retaining registered modules and their preferences. Attached module payloads are excluded from the public EXE.
+- **Donate Queues** submits selected eligible Costco queues through StockTrackers. Accepted queues move to **Donated Queues** and remain protected from cleanup. Saved donation status is now **Donated**; **Assigned** remains distinct.
+- Closing Queue Launcher with **X** or **Alt+F4** warns while donated tabs remain open. Cancel keeps the launcher running; confirmed exit leaves browser tabs open. Closed donated tabs/windows and historical donations do not trigger the warning. Explicit Sign out and required access shutdown continue to work normally.
+- Practice mode includes simulated donations and **Simulate tab close**, so both exit-warning outcomes can be tested without sending a donation or closing a real browser tab.
+- **Save Browser Size & Position** captures the separate Test window's dimensions and coordinates, handles display scaling and monitor fallback, and restores future managed windows without moving existing windows.
+- CAPTCHA zoom supports 50%–500%, including 300%. Test opens the embedded offline sample at the selected level.
+- Stop opening keeps browser tabs open. Cleanup, sharing/favorite protection, responsive queues, Radar recovery and saved preferences are retained.
 
-**Optional update:** the minimum supported version remains **1.18.3**. Supported clients can choose Download update or Not now. Unsupported or blocked versions still require an update.
+**Keep donated queue tabs open in Brave; closing them invalidates those queues.** Exiting the launcher stops its monitoring and donated-window warning but leaves those browser tabs open.
 
-Download **Queue.Launcher.exe** below. Close the previous launcher and run the download to update. Settings and existing retailer tabs are preserved. Windows, Brave, verified website/Discord access, and signed owner approval remain required.
+**Optional update:** the minimum supported version remains **1.18.3**. Supported clients may choose Download update or Not now. Unsupported or blocked versions still require an update.
 
-The single EXE embeds its assets and notices. Free local ConfuserEx control flow and Obfuscar name renaming/string hiding were applied and verified. Native and protected builds each passed 84 saved-size/layout assertions and 496 queue viewport assertions, alongside Radar recovery, isolated real-Brave regressions and a Microsoft Defender scan of the exact EXE.
+Download **Queue.Launcher.exe** below. Close the previous launcher, run the download and complete the normal installer. Settings and retailer tabs are preserved. Brave, verified website/Discord access and signed owner approval remain required.
 
-SHA-256: `2A75275C2C0CFF8AF7BBDCBBE09EA32CCF60F637A6BB1630F4E1768901779EE5`
+The public single EXE excludes attached private module payloads. Free local ConfuserEx control flow and Obfuscar name renaming/string hiding are verified. Native and protected builds each pass 95 geometry/layout assertions, 72 donation assertions and 496 queue viewport assertions, plus isolated real-Brave regressions and an exact-file Defender scan. Authenticated production event delivery, real donation delivery and an overnight Radar soak are not established by these fixtures.
+
+SHA-256: `E31D87CB90FA4AF1EB1093090AE73BC4295839BA60120F2A692C94CF7CF26255`
