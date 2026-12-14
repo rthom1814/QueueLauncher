@@ -16,8 +16,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  version-metadata:
+    if: github.repository == 'rthom1814/QueueLauncher' && github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Verify the EXE embeds the stable release version
+        shell: pwsh
+        run: |
+          $manifest = Get-Content -LiteralPath 'release/manifest.json' -Raw | ConvertFrom-Json
+          $version = $manifest.version
+          if ($version -isnot [string] -or $version -cnotmatch '\A(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})\z' -or
+              @($version.Split('.') | Where-Object { [int]$_ -gt 65535 }).Count) {
+            throw 'Publication requires a stable MAJOR.MINOR.PATCH version.'
+          }
+          $actual = (Get-Item -LiteralPath 'release/Queue Launcher.exe').VersionInfo.ProductVersion
+          if ($actual -cne $version) { throw "EXE product version '$actual' does not match stable manifest version '$version'." }
   publish:
     if: github.repository == 'rthom1814/QueueLauncher' && github.ref == 'refs/heads/main'
+    needs: version-metadata
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -54,8 +72,6 @@ jobs:
               or manifest.get('radar_recovery_verified') is not True):
               raise SystemExit('Approved control placement, queue resizing, saved size and Radar recovery must be verified.')
           version = manifest['version']
-          if not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', version):
-              raise SystemExit('Invalid version.')
           asset = pathlib.Path('release/Queue Launcher.exe')
           if manifest.get('file') != asset.name:
               raise SystemExit('Unexpected asset name.')

@@ -1,8 +1,8 @@
 {
-  "version": "1.22.7",
+  "version": "1.22.8",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "2F943D17E6A76668C228EF36E73F917B1C862B0F5593577B33A5B59D6721C837",
+  "sha256": "352CD3BE0B8DF145EDCA214E7E024C9163DC94CFC0874B3A80ADA4212A205804",
   "public_distribution_verified": true,
   "single_exe": true,
   "application_source_included": false,
@@ -53,15 +53,17 @@
   "offline_zoom_test_embedded": true,
   "defender_scan_verified": true,
   "defender_scan": {
-    "sha256": "2F943D17E6A76668C228EF36E73F917B1C862B0F5593577B33A5B59D6721C837",
-    "file": "Queue Launcher.exe",
+    "signatureUpdated": "2026-12-13T23:45:50Z",
     "realTimeProtectionEnabled": true,
     "engineVersion": "1.1.26110.6",
-    "signatureUpdated": "2026-12-13T13:09:35Z",
+    "signatureVersion": "1.465.86.0",
     "customScanCompleted": true,
     "verified": true,
-    "signatureVersion": "1.465.81.0",
+    "scannedAt": "2026-12-14T05:21:36.83226Z",
     "detections": 0,
-    "scannedAt": "2026-12-14T01:14:14.8338725Z"
-  }
+    "sha256": "352CD3BE0B8DF145EDCA214E7E024C9163DC94CFC0874B3A80ADA4212A205804",
+    "file": "Queue Launcher.exe"
+  },
+  "close_all_tabs_verified": true,
+  "close_all_tabs_assertions_per_build": 111
 }

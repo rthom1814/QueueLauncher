@@ -8,7 +8,13 @@ Queue Launcher monitors launcher-managed Costco queues in Brave and can auto-lau
 
 The distribution is one Windows EXE with embedded assets, helpers, and third-party notices. Brave Browser is required. A macOS version is not available.
 
-## New in 1.22.7
+## New in 1.22.8
+
+- **Close ALL Tabs** closes every launcher-managed tab, including favorites, shared tabs and donated queues. The confirmation warns when protected tabs are included, lists shared recipients when available, and explains that closing donated tabs invalidates their queues. **Cancel** leaves all tabs open.
+- Personal Brave tabs stay open. Donated entries remain in history with their browser status marked closed.
+- **Clear sharing & favorites...** remains under **Settings → Table Appearance**, with confirmation and Undo. The CAPTCHA and unprotected cleanup actions are still available separately.
+
+### Included from 1.22.7
 
 - After an accepted Radar auto-launch, the existing dashboard attention panel displays the detected product, retailer and detection time. It stays beside the queue totals.
 - When the first managed tab for that product becomes available to purchase, the same panel changes to **Purchase available** with **View Tab**. Stop opening clears the launch details and leaves browser tabs open.
@@ -77,7 +83,7 @@ Dashboard **Copy** reads the live tab and writes directly to the clipboard. A ch
 
 ## Optional updates
 
-Version **1.22.7** is an optional update. The minimum supported version remains **1.18.3**; older unsupported or explicitly blocked versions still require an update. Supported clients may choose **Download update** or **Not now** when offered a newer release. Downloading does not replace a running app automatically.
+Version **1.22.8** is an optional update. The minimum supported version remains **1.18.3**; older unsupported or explicitly blocked versions still require an update. Supported clients may choose **Download update** or **Not now** when offered a newer release. Downloading does not replace a running app automatically.
 
 ## Access and privacy
 
