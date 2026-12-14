@@ -109,7 +109,7 @@ jobs:
               --title "Queue Launcher $VERSION" \
               --notes-file release/notes.md
           fi
-          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest --notes-file release/notes.md
       - name: Verify the published EXE before retiring the old download
         shell: bash
         env:

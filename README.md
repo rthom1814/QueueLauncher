@@ -81,9 +81,9 @@ Choose **Test**, move and resize that separate browser window, then choose **Sav
 
 Dashboard **Copy** reads the live tab and writes directly to the clipboard. A checkmark confirms success for ten seconds. Copy does not change sharing protection.
 
-## Optional updates
+## Updates
 
-Version **1.22.8** is an optional update. The minimum supported version remains **1.18.3**; older unsupported or explicitly blocked versions still require an update. Supported clients may choose **Download update** or **Not now** when offered a newer release. Downloading does not replace a running app automatically.
+Version **1.22.8** is the minimum supported version. If you use an earlier version, download and install **1.22.8** to continue. Close the previous launcher before running the installer. Your settings and open retailer tabs are preserved.
 
 ## Access and privacy
 
