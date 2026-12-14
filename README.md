@@ -8,7 +8,13 @@ Queue Launcher monitors launcher-managed Costco queues in Brave and can auto-lau
 
 The distribution is one Windows EXE with embedded assets, helpers, and third-party notices. Brave Browser is required. A macOS version is not available.
 
-## New in 1.22.6
+## New in 1.22.7
+
+- After an accepted Radar auto-launch, the existing dashboard attention panel displays the detected product, retailer and detection time. It stays beside the queue totals.
+- When the first managed tab for that product becomes available to purchase, the same panel changes to **Purchase available** with **View Tab**. Stop opening clears the launch details and leaves browser tabs open.
+- Delayed browser updates use a compact **Updates delayed · Reconnecting** notice above the table. Existing donation checkboxes, sharing, Copy, protection, sorting, zoom and saved preferences remain available.
+
+### Included from 1.22.6
 
 - **Donate Queues** submits selected eligible Costco queues through StockTrackers ID Share. Accepted queues move to **Donated Queues** and stay protected from launcher cleanup. Saved donation status is simply **Donated**; **Assigned** remains a separate outcome.
 - Closing the launcher with **X** or **Alt+F4** warns while donated queue tabs remain open. **Keep launcher open** cancels; **Exit launcher** leaves browser tabs open. Closed donated tabs/windows and old donation history do not trigger the warning.
@@ -71,7 +77,7 @@ Dashboard **Copy** reads the live tab and writes directly to the clipboard. A ch
 
 ## Optional updates
 
-Version **1.22.6** is an optional update. The minimum supported version remains **1.18.3**; older unsupported or explicitly blocked versions still require an update. Supported clients may choose **Download update** or **Not now** when offered a newer release. Downloading does not replace a running app automatically.
+Version **1.22.7** is an optional update. The minimum supported version remains **1.18.3**; older unsupported or explicitly blocked versions still require an update. Supported clients may choose **Download update** or **Not now** when offered a newer release. Downloading does not replace a running app automatically.
 
 ## Access and privacy
 
