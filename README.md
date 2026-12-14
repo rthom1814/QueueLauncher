@@ -8,7 +8,13 @@ Queue Launcher monitors launcher-managed Costco queues in Brave and can auto-lau
 
 The distribution is one Windows EXE with embedded assets, helpers, and third-party notices. Brave Browser is required. A macOS version is not available.
 
-## New in 1.22.8
+## New in 1.23.0
+
+- Queue Launcher asks you to review and accept the end-user license agreement before installation or first use. Choose **I agree to the license terms**, then **Accept and continue**.
+- Acceptance is saved for the current Windows profile and agreement. If the terms change, Queue Launcher asks you to review them again.
+- Read the agreement and separate privacy notice in **Settings → About** or in the links below.
+
+### Included from 1.22.8
 
 - **Close ALL Tabs** closes every launcher-managed tab, including favorites, shared tabs and donated queues. The confirmation warns when protected tabs are included, lists shared recipients when available, and explains that closing donated tabs invalidates their queues. **Cancel** leaves all tabs open.
 - Personal Brave tabs stay open. Donated entries remain in history with their browser status marked closed.
@@ -83,9 +89,11 @@ Dashboard **Copy** reads the live tab and writes directly to the clipboard. A ch
 
 ## Updates
 
-Version **1.22.8** is the minimum supported version. If you use an earlier version, download and install **1.22.8** to continue. Close the previous launcher before running the installer. Your settings and open retailer tabs are preserved.
+Version **1.23.0** is the minimum supported version. If you use an earlier version, download and install **1.23.0** to continue. Close the previous launcher before running the installer. Your settings and open retailer tabs are preserved.
 
 ## Access and privacy
+
+Read the [End-User License Agreement](EULA.txt) and [Privacy Notice](PRIVACY.txt). The installer asks you to accept the agreement before installing. You can read both documents in **Settings → About**.
 
 The dedicated browser-control connection uses loopback (`127.0.0.1`) and applies to launcher-managed Brave sessions. Your regular Brave profile is separate. Discord handles account sign-in; the app does not export the website session's cookies or account tokens.
 

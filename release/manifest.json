@@ -1,8 +1,8 @@
 {
-  "version": "1.22.8",
+  "version": "1.23.0",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "352CD3BE0B8DF145EDCA214E7E024C9163DC94CFC0874B3A80ADA4212A205804",
+  "sha256": "FDFF171D47450B2FB245382A93EC57AC4212306803A1BDFB61767A896D359AA4",
   "public_distribution_verified": true,
   "single_exe": true,
   "application_source_included": false,
@@ -11,7 +11,7 @@
   "protection": "Verified free local ConfuserEx 1.6.0 control flow and Obfuscar 2.2.50 name renaming/string hiding.",
   "required_update": true,
   "optional_update_prompt_verified": true,
-  "minimum_supported_version": "1.22.8",
+  "minimum_supported_version": "1.23.0",
   "signed_version_controls": true,
   "attached_dev_module_payloads_embedded": false,
   "retailer_challenge_capture_excluded": true,
@@ -53,17 +53,23 @@
   "offline_zoom_test_embedded": true,
   "defender_scan_verified": true,
   "defender_scan": {
-    "signatureUpdated": "2026-12-13T23:45:50Z",
+    "sha256": "FDFF171D47450B2FB245382A93EC57AC4212306803A1BDFB61767A896D359AA4",
+    "scannedAt": "2026-12-14T07:01:55.3834879Z",
+    "detections": 0,
     "realTimeProtectionEnabled": true,
-    "engineVersion": "1.1.26110.6",
-    "signatureVersion": "1.465.86.0",
+    "file": "Queue Launcher.exe",
+    "signatureUpdated": "2026-12-13T23:45:50Z",
     "customScanCompleted": true,
     "verified": true,
-    "scannedAt": "2026-12-14T05:21:36.83226Z",
-    "detections": 0,
-    "sha256": "352CD3BE0B8DF145EDCA214E7E024C9163DC94CFC0874B3A80ADA4212A205804",
-    "file": "Queue Launcher.exe"
+    "engineVersion": "1.1.26110.6",
+    "signatureVersion": "1.465.86.0"
   },
   "close_all_tabs_verified": true,
-  "close_all_tabs_assertions_per_build": 111
+  "close_all_tabs_assertions_per_build": 111,
+  "license_acceptance_verified": true,
+  "license_assertions_per_build": 20,
+  "legal_document_sha256": {
+    "PRIVACY.txt": "244B882898444A8CF95FB81A93A3E699F2C176E3FC4F67A62BD9B8ED1D7D6720",
+    "EULA.txt": "F4B89804426CF99C5D26D0B8748B8C8958DF7FC3864E7E480CBA727232EE32DC"
+  }
 }

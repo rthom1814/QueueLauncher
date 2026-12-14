@@ -1,0 +1,27 @@
+Queue Launcher End-User License Agreement
+Terms version 1
+
+Publisher
+
+Queue Launcher is published by [SU]Hanniballs. This agreement applies to the Queue Launcher application and its updates. By selecting “I agree to the license terms” and choosing “Accept and continue,” you accept these terms.
+
+Permission to use Queue Launcher
+
+The publisher gives you permission to install and use the official Windows application for your own use while you have authorized access. You may share the official download link. You need written permission to redistribute the EXE or modify the publisher’s protected code or materials, except where applicable law permits otherwise. Third-party components remain available under their own licenses and notices.
+
+Access and updates
+
+Queue Launcher uses Brave and requires the applicable Discord membership and owner approval. Radar and queue donations also depend on StockTrackers access. A supported version may be required for continued access. You can stop using Queue Launcher and uninstall it at any time.
+
+Queues and third-party services
+
+You are responsible for following the applicable retailer, Discord, StockTrackers, and browser terms. Queue Launcher is an independent app. Costco, Brave, and Discord do not sponsor or endorse it. Queue Launcher does not guarantee access to a sale, your queue position, a wait estimate, a donation outcome, or a purchase. Closing a donated queue tab invalidates its queue.
+
+Warranties and liability
+
+To the extent permitted by applicable law, Queue Launcher is provided as is and as available, without warranties. To the extent permitted by applicable law, the publisher is not liable for losses arising from using or being unable to use the application. Rights and remedies that applicable law gives you and does not allow this agreement to limit still apply.
+
+Privacy and contact
+
+The Queue Launcher Privacy Notice explains how the app handles data. Contact [SU]Hanniballs through Discord for questions or permission requests.
+https://discord.com/users/347219600494166017

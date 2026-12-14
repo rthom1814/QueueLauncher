@@ -1,0 +1,21 @@
+Queue Launcher Privacy Notice
+Notice version 1
+
+This notice covers the Queue Launcher Windows application from [SU]Hanniballs.
+
+Sign-in and access checks
+
+Discord handles account sign-in and verifies membership. Queue Launcher uses the account identifier and display name for sign-in and membership checks and can keep an encrypted Discord session on your Windows profile. The app retrieves a signed owner access policy from GitHub and can cache it locally. For Drop Radar, the dedicated Brave profile signs in to StockTrackers and keeps the website session on your computer for reuse. Discord, GitHub, StockTrackers, Brave and retailer websites handle their own data under their respective policies.
+
+Queue monitoring and donations
+
+Queue Launcher reads queue status, reported wait times and queue IDs from tabs it manages in Brave. It uses a local browser connection for monitoring. Copy places the selected content on the Windows clipboard. Choosing Donate Queues submits the selected eligible queue IDs to StockTrackers through its ID Share page. Practice donations are simulated locally.
+
+Information on your computer
+
+Launcher settings, installation history, queue donation history, diagnostic files, and the dedicated browser sessions are stored on your computer. License acceptance is stored under your Windows profile as a fingerprint of the accepted agreement and a time of acceptance. Queue Launcher does not send the acceptance record to the publisher. Normal Exit keeps the dedicated StockTrackers session for reuse, subject to expiry. Sign out clears the dedicated saved sign-in and closes Queue Launcher. Your open retailer tabs remain open.
+
+Contact
+
+For privacy questions, contact [SU]Hanniballs through Discord.
+https://discord.com/users/347219600494166017

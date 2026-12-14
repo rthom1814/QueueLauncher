@@ -1,12 +1,10 @@
-Queue Launcher 1.22.8 adds **Close ALL Tabs** as the third dashboard cleanup action.
+**Required update.** Version **1.23.0** is the minimum supported version. Close the previous launcher, download **Queue.Launcher.exe**, and run the installer. Your settings and open retailer tabs are preserved.
 
-- Close every launcher-managed tab, including favorites, shared tabs and donated queues. Your personal Brave tabs stay open.
-- The confirmation warns when protected tabs are included, identifies shared recipients when available, and explains that closing donated tabs invalidates their queues. Choose **Cancel** to leave all tabs open.
-- Donated entries stay in history with their browser status marked closed.
-- **Clear sharing & favorites...** stays under **Settings → Table Appearance** with confirmation and Undo. This action leaves browser tabs open.
+Queue Launcher now asks you to review and accept the end-user license agreement before installation or first use. Check **I agree to the license terms**, then choose **Accept and continue**. Acceptance is saved for your Windows profile and these terms. If the terms change, the launcher asks you to review them again.
 
-**Required update.** Version **1.22.8** is the minimum supported version. If you use an earlier version, close Queue Launcher and run **Queue.Launcher.exe** to install the update. Your settings and open retailer tabs are preserved.
+- [End-User License Agreement](https://github.com/rthom1814/QueueLauncher/blob/main/EULA.txt)
+- [Privacy Notice](https://github.com/rthom1814/QueueLauncher/blob/main/PRIVACY.txt)
 
-The single EXE passed native and protected checks, isolated Brave integration checks, and a Microsoft Defender scan of the exact artifact. The build verified ConfuserEx control flow and Obfuscar name renaming and string hiding. Attached Dev modules remain external.
+Both documents are also available offline in **Settings → About**. The single EXE passed native and protected consent checks, isolated Brave regressions, and a Defender scan of the exact file. The build verified ConfuserEx control flow and Obfuscar name renaming and string hiding.
 
-SHA-256 `352CD3BE0B8DF145EDCA214E7E024C9163DC94CFC0874B3A80ADA4212A205804`
+SHA-256 `FDFF171D47450B2FB245382A93EC57AC4212306803A1BDFB61767A896D359AA4`
