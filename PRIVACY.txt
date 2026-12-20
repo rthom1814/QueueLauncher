@@ -9,7 +9,7 @@ Discord handles account sign-in and verifies membership. Queue Launcher uses the
 
 Queue monitoring and donations
 
-Queue Launcher reads queue status, reported wait times and queue IDs from tabs it manages in Brave. It uses a local browser connection for monitoring. Copy places the selected content on the Windows clipboard. Choosing Donate Queues submits the selected eligible queue IDs to StockTrackers through its ID Share page. Practice donations are simulated locally.
+Queue Launcher reads queue status, reported wait times and queue IDs from tabs it manages in Brave. It uses a local browser connection for monitoring and stores encrypted queue recovery checkpoints on this device. The Share ID dialog copies the selected content to the Windows clipboard when confirmed. Confirming a donation schedule or enabling Auto-Donate authorizes eligible queue IDs and wait times to be sent to StockTrackers through its ID Share page. Practice donations are simulated locally.
 
 Information on your computer
 

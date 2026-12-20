@@ -15,7 +15,7 @@ Queue Launcher uses Brave and requires the applicable Discord membership and own
 
 Queues and third-party services
 
-You are responsible for following the applicable retailer, Discord, StockTrackers, and browser terms. Queue Launcher is an independent app. Costco, Brave, and Discord do not sponsor or endorse it. Queue Launcher does not guarantee access to a sale, your queue position, a wait estimate, a donation outcome, or a purchase. Closing a donated queue tab invalidates its queue.
+You are responsible for following the applicable retailer, Discord, StockTrackers, and browser terms. Queue Launcher is an independent app. Costco, Brave, and Discord do not sponsor or endorse it. Queue Launcher does not guarantee access to a sale, your queue position, a wait estimate, a donation outcome, or a purchase.
 
 Warranties and liability
 
