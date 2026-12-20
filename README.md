@@ -2,16 +2,20 @@
 
 [Download Queue Launcher for Windows](https://github.com/rthom1814/QueueLauncher/releases/latest/download/Queue.Launcher.exe) · [Release notes](https://github.com/rthom1814/QueueLauncher/releases/latest)
 
-**Version 1.25.0 is required.** Close the previous launcher and run the downloaded EXE. Setup keeps your settings and open retailer tabs. You need [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
+**Version 1.25.1 is required.** Close the previous launcher and run the downloaded EXE. Setup keeps your settings and open retailer tabs. You need [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
 
 ## First launch after installation or upgrade
 
 1. Review the [license agreement](EULA.txt) and [privacy notice](PRIVACY.txt). Both are available in **Settings → About**.
-2. Select **Continue with Discord**. This starts the access checks. StockTrackers can reuse your saved sign-in. ID Share verifies your channel access before Drop Radar connects.
+2. Select **Login**. This starts the access checks. StockTrackers can reuse your saved sign-in. ID Share verifies your channel access before Drop Radar connects.
 3. The dashboard starts in **Practice mode** for your first session with this update. Closing the walkthrough keeps you in Practice mode. Select **Start Practice** to open test tabs in Brave. No real donations are sent in practice.
 4. Select **Exit practice mode** when you want to monitor live queues. Later launches start normally. You can revisit the walkthrough or enter Practice mode under **Settings → About → Getting started**.
 
 **Access Denied** means the signed-in account lacks the required permission. Check with a NorCal TCG administrator, then reopen the launcher after access is restored. If you see a connection error, check your internet connection and select **Retry**.
+
+## Supporting Queue Launcher
+
+**Donate** is at the far right of Settings. Select **Leave a tip** to open the SlackersUnited Venmo profile in your default browser.
 
 ## Installation and sign-in
 
