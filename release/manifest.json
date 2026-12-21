@@ -1,0 +1,33 @@
+{
+  "version": "1.26.0",
+  "distribution": "Public GitHub test branch",
+  "file": "Queue Launcher 1.26.0 CAPTCHA Zoom Test.exe",
+  "bytes": 11588856,
+  "sha256": "BA3C018F852BC1C35A066C4A0EA62A9859BEE213F0E2B9879C6D6B1D5719A43D",
+  "unsigned_sha256": "0C84A30486F024BFD0534E14C1AA34E462CCB99AC87E8B0C5784037CB229DD81",
+  "single_exe": true,
+  "private_modules_excluded_verified": true,
+  "obfuscation_verified": true,
+  "protection": "ConfuserEx control flow and Obfuscar name renaming and string hiding",
+  "public_source_inputs": 219,
+  "isolated_brave_checks_passed": true,
+  "authenticode": {
+    "certificate_profile": "QueueLauncher",
+    "timestamped": true,
+    "status": "Valid",
+    "publisher": "Roy Thomas"
+  },
+  "local_defender_scan": {
+    "signatureVersion": "1.467.102.0",
+    "sha256": "BA3C018F852BC1C35A066C4A0EA62A9859BEE213F0E2B9879C6D6B1D5719A43D",
+    "signatureUpdated": "2026-12-21T00:08:54Z",
+    "detections": 0,
+    "file": "Queue Launcher 1.26.0 CAPTCHA Zoom Test.exe",
+    "scannedAt": "2026-12-21T06:49:13.6986066Z",
+    "customScanCompleted": true,
+    "engineVersion": "1.1.26110.10",
+    "verified": true,
+    "realTimeProtectionEnabled": true
+  },
+  "status": "pending_browser_verification"
+}
