@@ -23,6 +23,12 @@
       "sha256": "E2074175DE1A67CEB2B14CA1AD4F59366ADEE7D3399D8520CC386C6E17F7A648",
       "status": "under_review",
       "note": "Defender quarantined the browser download of this test build as Trojan:Win32/Wacatac.H!ml. The browser download could not be hashed before quarantine."
+    },
+    {
+      "version": "1.26.1-rc.1",
+      "sha256": "E74D6242428CF9FC3A5DA952FAB8AEA5B07DC7708F43D161D372D5DC976CFA39",
+      "status": "under_review",
+      "note": "The project owner's download succeeded. A separate tester's browser reported a virus detection for the unobfuscated test build. The antivirus product and detection name are pending."
     }
   ]
 }
