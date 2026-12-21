@@ -1,6 +1,6 @@
 # Queue Launcher 1.26.1-rc.1
 
-This single EXE is for manual Defender download testing. It was compiled without obfuscation under a one-time test exception. Keep Defender enabled and stop testing if Windows reports a detection.
+**Testing paused pending antivirus review.** A tester’s browser blocked the download and reported a virus detection. Please stop testing this build and leave Windows protection enabled.
 
 SHA-256
 
