@@ -29,5 +29,20 @@
     "verified": true,
     "realTimeProtectionEnabled": true
   },
-  "status": "pending_browser_verification"
+  "status": "test_available_with_browser_reputation_warning",
+  "public_bytes_verified": true,
+  "browser_download_review": {
+    "staged_commit": "b43fcfbac52a59b885d2f182477e69462550081d",
+    "sha256": "BA3C018F852BC1C35A066C4A0EA62A9859BEE213F0E2B9879C6D6B1D5719A43D",
+    "browser": "Microsoft Edge",
+    "download_completed": false,
+    "download_status": "Edge displayed its uncommon-download warning.",
+    "browser_bytes_verified": true,
+    "internet_zone": 3,
+    "browser_file_custom_scan_completed": true,
+    "real_time_protection_enabled": true,
+    "detections": 0,
+    "signature_version": "1.467.102.0",
+    "checked_at": "2026-12-21T06:51:37.8113526Z"
+  }
 }
