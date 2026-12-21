@@ -29,6 +29,12 @@
           "sha256": "CF15835474BD20218D4DF42DEFB9CB9A7C4680A55783DB5911C002E9B223C42E",
           "status": "under_review",
           "note": "Microsoft Defender quarantined the browser download as Trojan:Script/Ulthar.A!ml. The detection named the embedded CaptchaZoom.zoom.js resource. The executable was withdrawn from the current test branch pending review."
+        },
+        {
+          "label": "Signed 1.26.0 RC Upgrade Test",
+          "sha256": "9D805ACFCE2E36AF3E28733124B516CB13A76642609F4F6B23FB21AE51D663FE",
+          "status": "under_review",
+          "note": "Defender identified a download from the staged GitHub commit as Trojan:Win32/Ulthar.A!ml (Severe) and quarantined it. Windows recorded the exact staged download URL. The blocked copy was not independently hashed."
         }
       ]
     },
