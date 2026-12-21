@@ -1,0 +1,35 @@
+{
+  "version": "1.26.0",
+  "distribution": "Public GitHub test branch",
+  "file": "Queue Launcher 1.26.0 RC Upgrade Test.exe",
+  "bytes": 11591416,
+  "sha256": "9D805ACFCE2E36AF3E28733124B516CB13A76642609F4F6B23FB21AE51D663FE",
+  "unsigned_sha256": "984000AE3F5880F02D830A48576519C766303FEC48BEC39A442CF888CE2B7E4A",
+  "single_exe": true,
+  "private_modules_excluded_verified": true,
+  "obfuscation_verified": true,
+  "protection": "ConfuserEx control flow and Obfuscar name renaming and string hiding",
+  "public_source_inputs": 219,
+  "in_place_release_candidate_upgrade_verified": true,
+  "newer_public_release_downgrade_blocked": true,
+  "isolated_brave_checks_passed": true,
+  "authenticode": {
+    "certificate_profile": "QueueLauncher",
+    "timestamped": true,
+    "status": "Valid",
+    "publisher": "Roy Thomas"
+  },
+  "local_defender_scan": {
+    "scannedAt": "2026-12-21T07:19:13.7343526Z",
+    "sha256": "9D805ACFCE2E36AF3E28733124B516CB13A76642609F4F6B23FB21AE51D663FE",
+    "file": "Queue Launcher 1.26.0 RC Upgrade Test.exe",
+    "signatureUpdated": "2026-12-21T00:08:54Z",
+    "detections": 0,
+    "customScanCompleted": true,
+    "realTimeProtectionEnabled": true,
+    "signatureVersion": "1.467.102.0",
+    "engineVersion": "1.1.26110.10",
+    "verified": true
+  },
+  "status": "pending_browser_verification"
+}
