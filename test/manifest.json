@@ -1,0 +1,33 @@
+{
+  "version": "1.26.0",
+  "configuration": "Production",
+  "distribution": "test_only",
+  "file": "Queue Launcher 1.26.0 signed test.exe",
+  "sha256": "CF15835474BD20218D4DF42DEFB9CB9A7C4680A55783DB5911C002E9B223C42E",
+  "unsigned_sha256": "03D8DB207E1671F1145F9D6751CFA870FCECCBBA4102FD3DD28FBAC89BBDF841",
+  "bytes": 11597560,
+  "single_exe": true,
+  "obfuscation_verified": true,
+  "protection": "Verified ConfuserEx control-flow protection and Obfuscar name renaming and string hiding.",
+  "isolated_brave_checks_passed": true,
+  "private_modules_excluded_verified": true,
+  "protected_inputs": 222,
+  "authenticode": {
+    "status": "Valid",
+    "publisher": "Roy Thomas",
+    "timestamped": true,
+    "certificate_profile": "QueueLauncher"
+  },
+  "local_defender_scan": {
+    "engineVersion": "1.1.26110.10",
+    "detections": 0,
+    "signatureUpdated": "2026-12-20T20:50:23Z",
+    "scannedAt": "2026-12-21T05:09:26.6417113Z",
+    "customScanCompleted": true,
+    "signatureVersion": "1.467.100.0",
+    "sha256": "CF15835474BD20218D4DF42DEFB9CB9A7C4680A55783DB5911C002E9B223C42E",
+    "realTimeProtectionEnabled": true,
+    "verified": true,
+    "file": "Queue Launcher 1.26.0 signed test.exe"
+  }
+}
