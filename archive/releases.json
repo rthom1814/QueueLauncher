@@ -17,6 +17,12 @@
       "sha256": "8DD4D5B116E02AB38481753C36030BFA5E723BB99783A0F6CC5D02F8ACDB8C42",
       "status": "under_review",
       "note": "Antivirus detections were reported after publication. The signed update requirement was withdrawn."
+    },
+    {
+      "version": "1.26.0",
+      "sha256": "E2074175DE1A67CEB2B14CA1AD4F59366ADEE7D3399D8520CC386C6E17F7A648",
+      "status": "under_review",
+      "note": "Defender quarantined the browser download of this test build as Trojan:Win32/Wacatac.H!ml. The browser download could not be hashed before quarantine."
     }
   ]
 }
