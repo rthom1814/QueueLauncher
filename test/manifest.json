@@ -29,5 +29,21 @@
     "realTimeProtectionEnabled": true,
     "verified": true,
     "file": "Queue Launcher 1.26.0 signed test.exe"
+  },
+  "status": "under_review",
+  "antivirus_review": {
+    "status": "under_review",
+    "threat": "Trojan:Script/Ulthar.A!ml",
+    "category": "Trojan",
+    "severity": "Severe",
+    "remediation": "Quarantine",
+    "detected_at_utc": "2026-12-21T05:14:59.3749451Z",
+    "quarantined_at_utc": "2026-12-21T05:15:14.2629335Z",
+    "origin": "Internet",
+    "embedded_resource_reported": "WindowLauncher.CaptchaZoom.zoom.js",
+    "defender_security_intelligence": "1.467.100.0",
+    "detection_download_hash_verified": false,
+    "matching_commit_pinned_url_verified": true,
+    "disposition": "Await Microsoft malware analysis."
   }
 }
