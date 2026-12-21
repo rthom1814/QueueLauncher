@@ -6,7 +6,6 @@ on:
     branches: [main]
     paths:
       - release/**
-      - .github/workflows/publish-release.yml
 
 permissions:
   contents: write
@@ -40,6 +39,7 @@ jobs:
     timeout-minutes: 5
     outputs:
       tag: ${{ steps.verified.outputs.tag }}
+      digest: ${{ steps.verified.outputs.digest }}
       required_update: ${{ steps.verified.outputs.required_update }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
@@ -85,6 +85,8 @@ jobs:
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
               output.write(f'version={version}\ntag=v{version}\ndigest={digest}\nrequired_update={str(manifest.get("required_update") is True).lower()}\n')
           PY
+      - name: Verify the reviewed public download
+        run: python3 archive/verify-download-review.py
       - name: Publish the single EXE release asset
         shell: bash
         env:
@@ -132,17 +134,33 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
-      - name: Preserve the legacy file and sign retirement after the new download is verified
+      - name: Record the archived EXE and sign version requirements after download verification
         shell: pwsh
         env:
           ACCESS_KEY_QUEUE_LAUNCHER: ${{ secrets.ACCESS_KEY_QUEUE_LAUNCHER }}
           VERIFIED_RELEASE_TAG: ${{ needs.publish.outputs.tag }}
+          VERIFIED_RELEASE_DIGEST: ${{ needs.publish.outputs.digest }}
           REQUIRED_UPDATE: ${{ needs.publish.outputs.required_update }}
         run: |
           $ErrorActionPreference = 'Stop'
           $control = Get-Content owner-access.json -Raw | ConvertFrom-Json
           $verifiedVersion = $env:VERIFIED_RELEASE_TAG -replace '^v', ''
           if ($verifiedVersion -notmatch '^\d+\.\d+\.\d+$') { throw 'Invalid verified release version.' }
+          $archive = Get-Content archive/releases.json -Raw | ConvertFrom-Json
+          $entry = @($archive.releases | Where-Object version -eq $verifiedVersion)
+          if ($entry.Count -gt 1 -or ($entry.Count -eq 1 -and
+              ($entry[0].status -ne 'reviewed' -or $entry[0].sha256 -ne $env:VERIFIED_RELEASE_DIGEST))) {
+            throw 'The existing archive entry is under review or has a different checksum.'
+          }
+          if ($entry.Count -eq 0) {
+            $archive.releases += [pscustomobject]@{
+              version = $verifiedVersion
+              sha256 = $env:VERIFIED_RELEASE_DIGEST
+              status = 'reviewed'
+              download_url = "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/$env:GITHUB_SHA/release/Queue%20Launcher.exe"
+            }
+            $archive | ConvertTo-Json -Depth 5 | Set-Content archive/releases.json -Encoding utf8
+          }
           if ([version]$verifiedVersion -ge [version]$control.latest_version) {
             $control.latest_version = $verifiedVersion
             if ($env:REQUIRED_UPDATE -eq 'true' -and [version]$verifiedVersion -gt [version]$control.minimum_version) {
@@ -154,11 +172,11 @@ jobs:
           ./renew-access.ps1
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- owner-access.json access.json v2/access.json
+          git add -- archive/releases.json owner-access.json access.json v2/access.json
           git diff --cached --quiet
           if ($LASTEXITCODE -eq 0) { exit 0 }
           if ($LASTEXITCODE -ne 1) { throw 'Could not compare owner policies.' }
-          git commit -m 'Publish version requirements after verified release download'
+          git commit -m 'Archive verified EXE and publish version requirements'
           if ($LASTEXITCODE -ne 0) { throw 'Could not commit owner policies.' }
           git push origin HEAD:main
           if ($LASTEXITCODE -ne 0) { throw 'Owner policy changed during signing; rerun against the current owner decision.' }

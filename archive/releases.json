@@ -1,0 +1,22 @@
+{
+  "releases": [
+    {
+      "version": "1.23.0",
+      "sha256": "FDFF171D47450B2FB245382A93EC57AC4212306803A1BDFB61767A896D359AA4",
+      "status": "under_review",
+      "note": "The retained local copy passed Defender. Windows blocked the Internet-marked GitHub download before its checksum could be verified."
+    },
+    {
+      "version": "1.25.0",
+      "sha256": "E3E8691985A03104CDC9FEF4A9ADD8F94B22D27E243504778F96AC29AFF87A48",
+      "status": "under_review",
+      "note": "Antivirus detections were reported after publication."
+    },
+    {
+      "version": "1.25.1",
+      "sha256": "8DD4D5B116E02AB38481753C36030BFA5E723BB99783A0F6CC5D02F8ACDB8C42",
+      "status": "under_review",
+      "note": "Antivirus detections were reported after publication. The signed update requirement was withdrawn."
+    }
+  ]
+}
