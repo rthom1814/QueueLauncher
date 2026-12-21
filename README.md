@@ -1,8 +1,8 @@
 # Queue Launcher
 
-[Download Queue Launcher for Windows](https://github.com/rthom1814/QueueLauncher/releases/latest/download/Queue.Launcher.exe) · [Release notes](https://github.com/rthom1814/QueueLauncher/releases/latest)
+[Queue Launcher 1.25.1 release status](https://github.com/rthom1814/QueueLauncher/releases/tag/v1.25.1)
 
-**Version 1.25.1 is required.** Close the previous launcher and run the downloaded EXE. Setup keeps your settings and open retailer tabs. You need [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
+**Version 1.25.1 is no longer required.** Please hold off on downloading it while we review antivirus detection reports. Existing installations of version 1.23.0 or newer meet the current minimum version. Queue Launcher requires [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
 
 ## First launch after installation or upgrade
 
