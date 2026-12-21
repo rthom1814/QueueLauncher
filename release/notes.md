@@ -1,9 +1,11 @@
-**Required update.** Version **1.25.1** is the minimum supported version. Close your previous launcher, download **Queue.Launcher.exe** and run it. Setup preserves saved settings and managed Brave tabs.
+**Queue Launcher 1.26.0 is an optional update.** Version 1.23.0 remains the minimum supported version.
 
-- **Donate** is at the far right of Settings. The support page uses the new Venmo wording.
-- Select **Login** to begin the ID Share access check. The sign-in screen shows **Access Denied** for missing channel access and **Retry** for connection problems.
-- Queue donation dialogs default to 30 minutes. The launcher restores qualifying shared queues after a restart, and dismissed donation warnings stay in history.
+- CAPTCHA zoom now applies the saved scale to visible supported challenges and clears when the challenge is dismissed. Ordinary pages keep their display scale.
+- Queue monitoring sends less page content to the launcher. The full URL remains available when you confirm Copy URL.
+- Setup can replace an earlier release candidate in the existing installation folder. It still protects newer stable installations from downgrade.
+
+The single Windows installer is signed and timestamped. The staged public Edge download matched the signed SHA-256 and passed the local Microsoft Defender scan.
 
 [License agreement](https://github.com/rthom1814/QueueLauncher/blob/main/EULA.txt) · [Privacy notice](https://github.com/rthom1814/QueueLauncher/blob/main/PRIVACY.txt)
 
-SHA-256 `8DD4D5B116E02AB38481753C36030BFA5E723BB99783A0F6CC5D02F8ACDB8C42`
+SHA-256 `B9684228840B3FA852F3130E4DDB4E9E324AAB3234DC23C8951D5C8917125D31`

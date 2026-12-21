@@ -20,10 +20,16 @@
     },
     {
       "version": "1.26.0",
-      "sha256": "E2074175DE1A67CEB2B14CA1AD4F59366ADEE7D3399D8520CC386C6E17F7A648",
-      "status": "under_review",
-      "note": "Defender quarantined the browser download of this test build as Trojan:Win32/Wacatac.H!ml. The browser download could not be hashed before quarantine.",
+      "sha256": "B9684228840B3FA852F3130E4DDB4E9E324AAB3234DC23C8951D5C8917125D31",
+      "status": "reviewed",
+      "download_url": "https://raw.githubusercontent.com/rthom1814/QueueLauncher/d2867bb1068f5e58f761343a492211db7499d151/release/Queue%20Launcher.exe",
       "test_builds": [
+        {
+          "label": "Earlier Queue Launcher 1.26.0 test",
+          "sha256": "E2074175DE1A67CEB2B14CA1AD4F59366ADEE7D3399D8520CC386C6E17F7A648",
+          "status": "under_review",
+          "note": "Defender quarantined the browser download of this test build as Trojan:Win32/Wacatac.H!ml. The browser download could not be hashed before quarantine."
+        },
         {
           "label": "Signed 1.26.0 test build",
           "sha256": "CF15835474BD20218D4DF42DEFB9CB9A7C4680A55783DB5911C002E9B223C42E",

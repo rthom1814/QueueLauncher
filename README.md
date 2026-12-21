@@ -1,8 +1,8 @@
 # Queue Launcher
 
-[Queue Launcher 1.25.1 release status](https://github.com/rthom1814/QueueLauncher/releases/tag/v1.25.1) · [Prior EXE archive](archive/README.md)
+[Download Queue Launcher 1.26.0](https://github.com/rthom1814/QueueLauncher/releases/download/v1.26.0/Queue.Launcher.exe) · [Prior EXE archive](archive/README.md)
 
-**Version 1.25.1 is no longer required.** Please hold off on downloading it while we review antivirus detection reports. Existing installations of version 1.23.0 or newer meet the current minimum version. Queue Launcher requires [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
+**Version 1.26.0 is an optional update.** Existing installations of version 1.23.0 or newer meet the current minimum version. Earlier files with antivirus reports remain listed in the archive for review. Queue Launcher requires [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
 
 ## First launch after installation or upgrade
 
