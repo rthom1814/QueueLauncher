@@ -1,6 +1,6 @@
 # Queue Launcher 1.26.0
 
-**Defender test candidate only.** This file is awaiting download verification. Keep Windows protections enabled. Stop if you receive a warning. Do not redistribute this test build.
+**Test build withdrawn pending antivirus review.** Microsoft Defender quarantined the browser download as `Trojan:Win32/Wacatac.H!ml`. Please stop testing this build and leave Windows protections enabled.
 
 The build includes the staff-only Metrics dashboard. No change to the stable version or update requirement is intended.
 
