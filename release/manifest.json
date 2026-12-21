@@ -31,7 +31,7 @@
     "engineVersion": "1.1.26110.10",
     "verified": true
   },
-  "status": "test_available_with_browser_reputation_warning",
+  "status": "under_review",
   "public_bytes_verified": true,
   "browser_download_review": {
     "staged_commit": "9cb36bc5e8c81081645164160d2002971660369c",
@@ -46,5 +46,17 @@
     "detections": 0,
     "signature_version": "1.467.102.0",
     "checked_at": "2026-12-21T07:20:48.9033507Z"
+  },
+  "antivirus_review": {
+    "status": "under_review",
+    "detection": "Trojan:Win32/Ulthar.A!ml",
+    "severity": "Severe",
+    "disposition": "Quarantined",
+    "source": "Downloads and attachments",
+    "detection_type": "FastPath",
+    "detected_at": "2026-12-21T17:42:45.9617886Z",
+    "security_intelligence_version": "1.467.102.0",
+    "reported_staged_commit": "9cb36bc5e8c81081645164160d2002971660369c",
+    "quarantined_download_sha256_verified": false
   }
 }
