@@ -61,6 +61,12 @@
           "sha256": "C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691",
           "status": "under_review",
           "note": "The signed EXE passed a local Defender scan. Microsoft Defender quarantined its private GitHub Edge download as Trojan:Win32/Wacatac.H!ml (Severe). Defender tied the event to the staged commit. The blocked download could not be independently hashed. This candidate was withheld from stable publication."
+        },
+        {
+          "label": "Signed 1.26.1 candidate using the raw GitHub approval URL only",
+          "sha256": "EE329080F7C651A0972F0B3E448E2F33685C346CE51B9B5EA4FD925FECD7B42B",
+          "status": "under_review",
+          "note": "The signed EXE passed a local Defender scan. Microsoft Defender quarantined its private GitHub Edge download as Trojan:Win32/Ulthar.A!ml (Severe). Defender tied the event to the staged commit. The blocked download could not be independently hashed. This candidate was withdrawn from the private test branch."
         }
       ]
     }
