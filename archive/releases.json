@@ -54,7 +54,15 @@
       "version": "1.26.1",
       "sha256": "04175A51A1DB9B1581BACA7489FD2329DD4B0BFF7D7E5D7F1F338001BCCB3CC1",
       "status": "under_review",
-      "note": "The signed candidate passed a local Defender scan. Microsoft Defender then quarantined the staged Edge download as Trojan:Win32/Ulthar.A!ml (Severe). Defender recorded the commit-pinned source. The download was blocked before its checksum could be independently verified. The candidate was withdrawn before stable publication."
+      "note": "The signed candidate passed a local Defender scan. Microsoft Defender then quarantined the staged Edge download as Trojan:Win32/Ulthar.A!ml (Severe). Defender recorded the commit-pinned source. The download was blocked before its checksum could be independently verified. The candidate was withdrawn before stable publication.",
+      "test_builds": [
+        {
+          "label": "Signed 1.26.1 candidate with StockTrackers sign-in fix",
+          "sha256": "C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691",
+          "status": "under_review",
+          "note": "The signed EXE passed a local Defender scan. Microsoft Defender quarantined its private GitHub Edge download as Trojan:Win32/Wacatac.H!ml (Severe). Defender tied the event to the staged commit. The blocked download could not be independently hashed. This candidate was withheld from stable publication."
+        }
+      ]
     }
   ]
 }
