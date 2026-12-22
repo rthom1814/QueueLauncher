@@ -1,1 +1,1 @@
-Queue Launcher improves GitHub approval checks, keeps Brave on your chosen monitor, and fixes the click count for experimental CAPTCHA tab advance.
+This update fixes the StockTrackers sign-in retry loop, adds a GitHub approval fallback, keeps Brave on its current monitor, and corrects the CAPTCHA tab advance click count.
