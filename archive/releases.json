@@ -49,6 +49,12 @@
       "sha256": "E74D6242428CF9FC3A5DA952FAB8AEA5B07DC7708F43D161D372D5DC976CFA39",
       "status": "under_review",
       "note": "The project owner's download succeeded. A separate tester's browser reported a virus detection for the unobfuscated test build. The antivirus product and detection name are pending."
+    },
+    {
+      "version": "1.26.1",
+      "sha256": "04175A51A1DB9B1581BACA7489FD2329DD4B0BFF7D7E5D7F1F338001BCCB3CC1",
+      "status": "under_review",
+      "note": "The signed candidate passed a local Defender scan. Microsoft Defender then quarantined the staged Edge download as Trojan:Win32/Ulthar.A!ml (Severe). Defender recorded the commit-pinned source. The download was blocked before its checksum could be independently verified. The candidate was withdrawn before stable publication."
     }
   ]
 }

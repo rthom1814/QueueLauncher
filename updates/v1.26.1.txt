@@ -1,0 +1,1 @@
+Queue Launcher improves GitHub approval checks, keeps Brave on your chosen monitor, and fixes the click count for experimental CAPTCHA tab advance.
