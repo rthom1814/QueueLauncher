@@ -1,14 +1,14 @@
 {
-  "version": "1.26.0",
+  "version": "1.26.1",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "B9684228840B3FA852F3130E4DDB4E9E324AAB3234DC23C8951D5C8917125D31",
+  "sha256": "C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691",
   "public_distribution_verified": true,
   "single_exe": true,
   "application_source_included": false,
   "obfuscation_verified": true,
   "control_flow_verified": true,
-  "protection": "ConfuserEx 1.6.0 control flow and Obfuscar 2.2.50 name/string protection; MIT, free and local",
+  "protection": "ConfuserEx 1.6.0 control flow and Obfuscar 2.2.50 name renaming and string hiding.",
   "required_update": false,
   "optional_update_prompt_verified": true,
   "minimum_supported_version": "1.23.0",
@@ -34,7 +34,6 @@
   "browser_integration_verified": true,
   "captcha_only_zoom": true,
   "captcha_zoom_extension_embedded": false,
-  "browser_zoom_checks": 623,
   "publisher_signature": {
     "timestamp_verified": true,
     "publisher": "Roy Thomas",
@@ -42,37 +41,41 @@
   },
   "defender_scan_verified": true,
   "defender_scan": {
-    "engineVersion": "1.1.26110.10",
-    "detections": 0,
-    "signatureUpdated": "2026-12-21T10:56:38Z",
-    "scannedAt": "2026-12-21T18:47:03.9084564Z",
-    "customScanCompleted": true,
-    "signatureVersion": "1.467.109.0",
-    "sha256": "B9684228840B3FA852F3130E4DDB4E9E324AAB3234DC23C8951D5C8917125D31",
-    "realTimeProtectionEnabled": true,
+    "signatureUpdated": "2026-12-22T09:13:14.0000000Z",
     "verified": true,
-    "file": "Queue Launcher 1.26.0 CAPTCHA Zoom Test.exe"
+    "detections": 0,
+    "scannedAt": "2026-12-22T17:38:11.8409566Z",
+    "customScanCompleted": true,
+    "realTimeProtectionEnabled": true,
+    "file": "Queue Launcher.exe",
+    "signatureVersion": "1.467.123.0",
+    "engineVersion": "1.1.26110.10",
+    "sha256": "C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691"
   },
   "public_download_review": {
     "download_completed": true,
     "browser": "Microsoft Edge",
-    "source_commit": "d2867bb1068f5e58f761343a492211db7499d151",
+    "source_commit": "94e7d947e4be474fe7abbf6dd82110b1bdfb7b97",
     "internet_zone": 3,
     "defender_scan": {
       "verified": true,
-      "sha256": "B9684228840B3FA852F3130E4DDB4E9E324AAB3234DC23C8951D5C8917125D31",
-      "file": "Queue Launcher.exe",
+      "sha256": "C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691",
+      "file": "Queue Launcher (2).exe",
       "engineVersion": "1.1.26110.10",
-      "signatureVersion": "1.467.109.0",
-      "scannedAt": "2026-12-21T19:16:29.9007229Z",
-      "scanStartedAt": "2026-12-21T19:16:29.1277047Z",
+      "signatureVersion": "1.467.130.0",
+      "signatureUpdated": "2026-12-22T20:11:49.0000000Z",
+      "scannedAt": "2026-12-23T02:49:18.9381146Z",
+      "scanStartedAt": "2026-12-23T02:48:54.6088009Z",
       "customScanCompleted": true,
       "realTimeProtectionEnabled": true,
       "detections": 0,
-      "scanStartRecordId": 16504,
-      "scanEndRecordId": 16505,
       "internetZone": 3,
-      "downloadSourceCommit": "d2867bb1068f5e58f761343a492211db7499d151"
-    }
-  }
+      "downloadSourceCommit": "94e7d947e4be474fe7abbf6dd82110b1bdfb7b97",
+      "scanStartRecordId": 16656,
+      "scanEndRecordId": 16657
+    },
+    "microsoft_determination": "Not malware. Detection removed."
+  },
+  "control_flow_transformed_methods": 1461,
+  "seamless_sign_in_verified": true
 }

@@ -1,8 +1,8 @@
 # Queue Launcher
 
-[Download Queue Launcher 1.26.0](https://github.com/rthom1814/QueueLauncher/releases/download/v1.26.0/Queue.Launcher.exe) · [Prior EXE archive](archive/README.md)
+[Download Queue Launcher 1.26.1](https://github.com/rthom1814/QueueLauncher/releases/download/v1.26.1/Queue.Launcher.exe) · [Prior EXE archive](archive/README.md)
 
-**Version 1.26.0 is an optional update.** Existing installations of version 1.23.0 or newer meet the current minimum version. Earlier files with antivirus reports remain listed in the archive for review. Queue Launcher requires [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
+**Version 1.26.1 is an optional update.** Existing installations of version 1.23.0 or newer meet the current minimum version. Earlier files with antivirus reports remain listed in the archive for review. Queue Launcher requires [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
 
 ## First launch after installation or upgrade
 
@@ -50,4 +50,4 @@ Queue Launcher is independent of Costco, Brave and Discord. See **Settings → A
 
 This repository contains the single Windows EXE, release metadata and access policy files. External Dev modules remain separate. The Windows build verifies ConfuserEx control flow and Obfuscar name renaming and string hiding, runs Brave integration checks and scans the protected EXE with Microsoft Defender.
 
-The owner manages [owner-access.json](owner-access.json). The publication workflow downloads the release and checks its SHA-256 before advancing the signed minimum version and retiring older stable releases. Do not edit the signatures in the generated access files.
+The owner manages [owner-access.json](owner-access.json). The publication workflow downloads the release and checks its SHA-256 before updating the signed version policy and retiring older stable releases. Do not edit the signatures in the generated access files.

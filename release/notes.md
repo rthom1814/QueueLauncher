@@ -1,11 +1,12 @@
-**Queue Launcher 1.26.0 is an optional update.** Version 1.23.0 remains the minimum supported version.
+**Queue Launcher 1.26.1 is an optional update.** Version 1.23.0 remains the minimum supported version.
 
-- CAPTCHA zoom now applies the saved scale to visible supported challenges and clears when the challenge is dismissed. Ordinary pages keep their display scale.
-- Queue monitoring sends less page content to the launcher. The full URL remains available when you confirm Copy URL.
-- Setup can replace an earlier release candidate in the existing installation folder. It still protects newer stable installations from downgrade.
+- Fixes a StockTrackers sign-in retry loop and rechecks ID Share access after sign-in.
+- Adds a fallback for retrieving signed GitHub approval.
+- Keeps the existing Brave window on its current monitor when opening more tabs.
+- Counts only challenge-image clicks for experimental CAPTCHA tab advance.
 
-The single Windows installer is signed and timestamped. The staged public Edge download matched the signed SHA-256 and passed the local Microsoft Defender scan.
+The single Windows installer is signed and timestamped. Microsoft reviewed the submitted EXE and removed the Defender detection. A fresh GitHub download matched the signed SHA-256 and passed Microsoft Defender.
 
 [License agreement](https://github.com/rthom1814/QueueLauncher/blob/main/EULA.txt) · [Privacy notice](https://github.com/rthom1814/QueueLauncher/blob/main/PRIVACY.txt)
 
-SHA-256 `B9684228840B3FA852F3130E4DDB4E9E324AAB3234DC23C8951D5C8917125D31`
+SHA-256 `C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691`
