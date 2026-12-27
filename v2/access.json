@@ -2,11 +2,11 @@
   "schema_version": 2,
   "server_id": "1546565418896859206",
   "allow": true,
-  "issued_at": "2026-12-26T20:54:23Z",
-  "expires_at": "2027-01-02T20:54:23Z",
+  "issued_at": "2026-12-27T21:27:01Z",
+  "expires_at": "2027-01-03T21:27:01Z",
   "minimum_version": "1.23.0",
   "latest_version": "1.26.1",
   "blocked_versions": [],
   "download_url": "https://github.com/rthom1814/QueueLauncher/releases/latest/download/Queue.Launcher.exe",
-  "signature": "CaJPOWus1iqgExQMB7v1LmzaFKggHme5g5Q6Z2nUyQltl2kdhpC1vXZNAC98bL7Ui9HbrfsKMSLUlxyS1h/awOBiSarxBczmrMozl5V5cgZpWA0/R7dSS2sOiCIP4JkhjOnF8wxOLOrGMnquNJgzDYNgCyqip6Y3a0qoT7ioSUO9SWL5AetNy6zYROOxIRswCu5T79ASIO5TQqfANKzRhkkEdmLlXOYZudN565kYTZIWr7MWNBrMoG9IaVcX6MWeCDPxoENiA16Et2wO7u4gWf5xxhsxw9lLY+0ysNJ+ihgv08DN53vsPf6iUBuoMHrPaJZ458BU6lQuwjTPT8nOoJfvDtxvMRVxUlA7LsszOCnrmaOMeQ2n5eI/6JNV1pQTT9kyshJ42nrW6EuP1XgxIsgzzBdpWxxTUQxJJlGlEFZjFrwEzj3c5/xen6ZD6BHOrDI4YG+l7uQK29xBNdZPVAYc2KhszOZRN1JcQQHr3H8SQ1KWXLWffceIxmSjnbA5"
+  "signature": "JMDGJDrl83/gq26/QA34+hWp6F8GIqAUB0YmQ8n5OJ6yL/shKyf4rCAGsm50L5WpeSAI97MQguCETCSuSTJPHONH1Z0JSNx3JDVYsgPTqn6KrKQzvTO8oBc3DU5hJuIUT2yPSjV9oupjt4tT+MLu1GdxNklUXIyK3EKhYkvjGH8Vmh+Bp75bC/pUG1qX8v3sIzYyGQP4sohhoY7pHOWN1alG7oCyZZoDuW5cA9dft6CzlTBeyAmG7rGduGR4eqD3oETW07tsjweKENoRIIUrThVweGiOGV2maPq7mhWbjX97yLtBQOmGvkITnW0NGpmGH0oEmLhvHgjXGdH6njRXZ+k7LNEIzSFaHDgwjMyuIIWl5cDOtM3v4GO+nPP90YWplhWZLUtO+RifnY9tyq7AoqJu2eYPek12yEHjUGshFdCCfmvvWQB3i1hcxMTdx7sOF/45W4q1mzt3cfDHlF5DE84tEiGPPLvv2z0CYmkN3K9UhhGtEp60CNBSvXiEMeeD"
 }
