@@ -70,6 +70,12 @@
           "note": "The signed EXE passed a local Defender scan. Microsoft Defender quarantined its private GitHub Edge download as Trojan:Win32/Ulthar.A!ml (Severe). Defender tied the event to the staged commit. The blocked download could not be independently hashed. This candidate was withdrawn from the private test branch."
         }
       ]
+    },
+    {
+      "version": "1.27.0",
+      "sha256": "ee5a04660b739c0347a7a82045f755356217ffffdfc65fc37bb50c0055e3daa8",
+      "status": "reviewed",
+      "download_url": "https://raw.githubusercontent.com/rthom1814/QueueLauncher/2ebac225512763920beedcdb3c4a97549a3d1a11/release/Queue%20Launcher.exe"
     }
   ]
 }
