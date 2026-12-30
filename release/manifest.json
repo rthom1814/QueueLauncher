@@ -1,8 +1,8 @@
 {
-  "version": "1.26.1",
+  "version": "1.27.0",
   "configuration": "Production",
   "file": "Queue Launcher.exe",
-  "sha256": "C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691",
+  "sha256": "EE5A04660B739C0347A7A82045F755356217FFFFDFC65FC37BB50C0055E3DAA8",
   "public_distribution_verified": true,
   "single_exe": true,
   "application_source_included": false,
@@ -28,54 +28,48 @@
   "first_launch_practice_verified": true,
   "license_acceptance_verified": true,
   "legal_document_sha256": {
-    "PRIVACY.txt": "2EB3C548CAEAD1746FAFBE0107B4F7D1422FF3A6DD0BA5966EFD16DB06612596",
-    "EULA.txt": "9AA109308BA9718761AF45392F059199A56CF2E6E1BFD514AEC6EBC48F103EB3"
+    "EULA.txt": "9AA109308BA9718761AF45392F059199A56CF2E6E1BFD514AEC6EBC48F103EB3",
+    "PRIVACY.txt": "2EB3C548CAEAD1746FAFBE0107B4F7D1422FF3A6DD0BA5966EFD16DB06612596"
   },
   "browser_integration_verified": true,
-  "captcha_only_zoom": true,
-  "captcha_zoom_extension_embedded": false,
+  "seamless_sign_in_verified": true,
+  "control_flow_transformed_methods": 1503,
+  "authenticated_live_radar_ping_verified": false,
   "publisher_signature": {
-    "timestamp_verified": true,
+    "status": "Valid",
     "publisher": "Roy Thomas",
-    "status": "Valid"
+    "timestamp_verified": true,
+    "certificate_thumbprint": "AB3E0BCCFFFD4987AFA8C06A628A72A11BC98505"
   },
   "defender_scan_verified": true,
   "defender_scan": {
-    "signatureUpdated": "2026-12-22T09:13:14.0000000Z",
     "verified": true,
     "detections": 0,
-    "scannedAt": "2026-12-22T17:38:11.8409566Z",
-    "customScanCompleted": true,
+    "scannedAt": "2026-12-30T05:47:14.2796662Z",
+    "signatureUpdated": "2026-12-29T05:11:18Z",
+    "engineVersion": "1.1.26110.12",
+    "sha256": "EE5A04660B739C0347A7A82045F755356217FFFFDFC65FC37BB50C0055E3DAA8",
     "realTimeProtectionEnabled": true,
-    "file": "Queue Launcher.exe",
-    "signatureVersion": "1.467.123.0",
-    "engineVersion": "1.1.26110.10",
-    "sha256": "C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691"
+    "customScanCompleted": true,
+    "signatureVersion": "1.469.20.0",
+    "file": "Queue Launcher.exe"
   },
   "public_download_review": {
     "download_completed": true,
     "browser": "Microsoft Edge",
-    "source_commit": "94e7d947e4be474fe7abbf6dd82110b1bdfb7b97",
+    "source_commit": "7c7b0a889e6e90884b443f81ed28bfe61b893eae",
     "internet_zone": 3,
     "defender_scan": {
-      "verified": true,
-      "sha256": "C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691",
-      "file": "Queue Launcher (2).exe",
-      "engineVersion": "1.1.26110.10",
-      "signatureVersion": "1.467.130.0",
-      "signatureUpdated": "2026-12-22T20:11:49.0000000Z",
-      "scannedAt": "2026-12-23T02:49:18.9381146Z",
-      "scanStartedAt": "2026-12-23T02:48:54.6088009Z",
       "customScanCompleted": true,
+      "scannedAt": "2026-12-30T05:48:19.2731879Z",
+      "signatureVersion": "1.469.20.0",
+      "verified": true,
       "realTimeProtectionEnabled": true,
-      "detections": 0,
-      "internetZone": 3,
-      "downloadSourceCommit": "94e7d947e4be474fe7abbf6dd82110b1bdfb7b97",
-      "scanStartRecordId": 16656,
-      "scanEndRecordId": 16657
-    },
-    "microsoft_determination": "Not malware. Detection removed."
-  },
-  "control_flow_transformed_methods": 1461,
-  "seamless_sign_in_verified": true
+      "file": "Queue Launcher.exe",
+      "sha256": "EE5A04660B739C0347A7A82045F755356217FFFFDFC65FC37BB50C0055E3DAA8",
+      "signatureUpdated": "2026-12-29T05:11:18Z",
+      "engineVersion": "1.1.26110.12",
+      "detections": 0
+    }
+  }
 }

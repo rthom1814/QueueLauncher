@@ -1,0 +1,1 @@
+Adds Walmart queue alerts and separate Brave profile choices for Walmart and Pokémon Center. Walmart opens one window per product. Pokémon Center opens one launcher-started window at a time.

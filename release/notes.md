@@ -1,12 +1,12 @@
-**Queue Launcher 1.26.1 is an optional update.** Version 1.23.0 remains the minimum supported version.
+**Queue Launcher 1.27.0 is an optional update.** The minimum supported version remains 1.23.0.
 
-- Fixes a StockTrackers sign-in retry loop and rechecks ID Share access after sign-in.
-- Adds a fallback for retrieving signed GitHub approval.
-- Keeps the existing Brave window on its current monitor when opening more tabs.
-- Counts only challenge-image clicks for experimental CAPTCHA tab advance.
-
-The single Windows installer is signed and timestamped. Microsoft reviewed the submitted EXE and removed the Defender detection. A fresh GitHub download matched the signed SHA-256 and passed Microsoft Defender.
+- Adds Walmart queue alerts to Drop Radar with the existing alert sound and quiet hours.
+- Adds separate Brave profile selectors for Walmart and Pokémon Center to reuse your existing retailer sign-in.
+- Walmart opens one window per product. Repeated pings for the same product leave its open window in place.
+- Pokémon Center opens one launcher-started window at a time. Its launcher-managed tab option remains available.
+- Shows the opening rule beneath each retailer and reports personal-profile launches in Radar activity.
 
 [License agreement](https://github.com/rthom1814/QueueLauncher/blob/main/EULA.txt) · [Privacy notice](https://github.com/rthom1814/QueueLauncher/blob/main/PRIVACY.txt)
+Signed and timestamped by **Roy Thomas**.
 
-SHA-256 `C5F995681A5BD07034ACCF85D5C1A4CD736F1651C1BE0416808AB1F9FA8C0691`
+SHA-256: EE5A04660B739C0347A7A82045F755356217FFFFDFC65FC37BB50C0055E3DAA8

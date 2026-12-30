@@ -1,8 +1,8 @@
 # Queue Launcher
 
-[Download Queue Launcher 1.26.1](https://github.com/rthom1814/QueueLauncher/releases/download/v1.26.1/Queue.Launcher.exe) · [Prior EXE archive](archive/README.md)
+[Download Queue Launcher 1.27.0](https://github.com/rthom1814/QueueLauncher/releases/download/v1.27.0/Queue.Launcher.exe) · [Prior EXE archive](archive/README.md)
 
-**Version 1.26.1 is an optional update.** Existing installations of version 1.23.0 or newer meet the current minimum version. Earlier files with antivirus reports remain listed in the archive for review. Queue Launcher requires [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
+**Version 1.27.0 is an optional update.** Existing installations of version 1.23.0 or newer meet the current minimum version. Earlier files with antivirus reports remain listed in the archive for review. Queue Launcher requires [Brave Browser](https://brave.com/download/) and access to the NorCal TCG Discord queue-share channel.
 
 ## First launch after installation or upgrade
 
@@ -40,7 +40,13 @@ Choose **Queue ID** to copy just the ID or **Instructions** to include your word
 
 ## Drop Radar and access
 
-NorCal TCG Discord provides Drop Radar alerts for Costco and Pokémon Center. Use **Settings → Drop Radar** to choose retailers and configure automatic opening. Check the Radar status before a drop.
+In **Settings → Drop Radar**, choose which retailers to monitor and which may open Brave automatically. Walmart monitoring starts enabled, and Walmart auto-launch is opt-in. The existing alarm and quiet hours apply to fresh queue alerts.
+
+- **Costco** uses your opening settings and launch cooldown.
+- **Pokémon Center** can use a launcher-managed tab or a selected Brave profile. Radar opens one Pokémon Center window at a time. Closing it allows a later alert to open another.
+- **Walmart** opens one window per product in your selected Brave profile. Repeat alerts for an open product use the same window. After you close it, a fresh queue alert can open another.
+
+Personal-profile launches use that profile’s existing retailer sign-in. Radar activity shows the product and the profile. Close these windows in Brave. Launcher-managed tabs appear in **Queues**.
 
 Queue Launcher uses a dedicated Brave session for StockTrackers. Discord handles account sign-in. The launcher checks signed owner approval at sign-in and daily while running. During a temporary GitHub outage it may reuse prior approval until its original seven-day expiry. ID Share still requires a live connection.
 
