@@ -1,0 +1,23 @@
+name: Publish verified Mac beta
+on:
+  push:
+    branches: [mac-beta-1.27.0]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: mac-beta
+      - working-directory: mac-beta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          dmg=Queue.Launcher.Mac.1.27.0.arm64.Beta.dmg
+          echo "b541f95e8bcf18f11f1b9c033b70e356cdac3333121adc025a67e712ae13219e  $dmg" | sha256sum -c -
+          sha256sum -c "$dmg.sha256"
+          gh release create mac-test-v1.27.0 --target main --prerelease --title "Queue Launcher for Mac 1.27.0 (Apple Silicon beta)" --notes-file notes.md "$dmg" "$dmg.sha256"
